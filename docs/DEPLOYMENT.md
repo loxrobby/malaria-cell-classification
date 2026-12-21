@@ -14,3 +14,7 @@ From the project root, run `docker build -t cellscope .` then `docker run --rm -
 4. Check build logs, `/api/health`, and a real image prediction. Enable auto-deploy for the selected branch and confirm a subsequent push triggers a successful deployment.
 
 The model was trained with TensorFlow 2.22 / Keras 3.16, so runtime compatibility must be verified in the actual container. A small model file does not imply the TensorFlow runtime has a small memory or image footprint. Images are not retained by the application, although temporary upload files may be used during a request. No domain, GitHub repository, server access or deployed URL has been configured by this document.
+
+## Working copy and repository history
+
+The private GitHub repository was populated using the GitHub integration; this local workspace has separate Git history. For future edits intended to trigger Dokploy, clone the private repository into a fresh folder after authenticating Git, then work and push from that clone. Do not force-push this working copy over the private repository. The repository excludes the full image dataset and intermediate training checkpoints. Download the source dataset separately and retrain if those checkpoints are needed to rerun all training sections.
