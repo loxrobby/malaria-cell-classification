@@ -1,0 +1,113 @@
+{
+  "phase": 6,
+  "evaluation_split": "test",
+  "evaluation_count": 1,
+  "model": "custom_cnn",
+  "checkpoint": "outputs/checkpoints/custom_cnn/best.keras",
+  "checkpoint_sha256": "4c9f57034d5258d96676178747eb9aed89296e3954d49d1b0f27ed71d4c7bec4",
+  "selection_record": "outputs/experiments/phase6/model_selection.json",
+  "selection_record_sha256": "66bb43a963e1ead87b4aec6a9a98f46ea4b6b29e46d18eac70b8ac8c12dd5364",
+  "selection_timestamp_utc": "2026-12-21T16:56:04.634994+00:00",
+  "evaluation_started_utc": "2026-12-21T16:56:10.013662+00:00",
+  "evaluation_finished_utc": "2026-12-21T16:56:20.048912+00:00",
+  "selection_recorded_before_evaluation": true,
+  "threshold": 0.35,
+  "decision_rule": "score >= 0.35 means Parasitized (1); score < 0.35 means Uninfected (0)",
+  "class_mapping": {
+    "0": "Uninfected",
+    "1": "Parasitized"
+  },
+  "preprocessing_contract": {
+    "decode": "Decode the PNG as RGB with 3 channels.",
+    "resize": "Resize to 224 x 224 with bilinear interpolation, TensorFlow tf.image.resize, antialias=False.",
+    "aspect_ratio": "Resizing a non-square image to a square changes its aspect ratio, as during training and validation.",
+    "input_to_model": "Float32 RGB tensor shaped (batch, 224, 224, 3), pixel values from 0 to 255.",
+    "embedded_preprocessing": "The first model layer, scale_to_0_1, is Rescaling(1/255) and divides the input by 255 once, giving values from 0 to 1.",
+    "external_scaling": "Do not divide by 255 before calling the model. The model performs that division itself.",
+    "augmentation": "No random augmentation during validation, test, or inference.",
+    "inference_mode": "Call the model with predict or with training=False, so dropout is inactive and batch normalization uses its stored statistics.",
+    "output": "One sigmoid score from 0 to 1. Higher scores indicate stronger model evidence for the parasitized class.",
+    "decision_rule": "score >= 0.35 means Parasitized (1). score < 0.35 means Uninfected (0).",
+    "score_interpretation": "The score is the model's sigmoid output. It is not a clinically calibrated probability."
+  },
+  "augmentation": "none",
+  "row_order": "data/splits/test.csv file order",
+  "batch_size": 32,
+  "split_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "test_images": 4134,
+  "uninfected_images": 2067,
+  "parasitized_images": 2067,
+  "verified_mapping_groups": {
+    "canonical_patient_groups": 29,
+    "original_mapping_keys": 30
+  },
+  "metrics": {
+    "threshold": 0.35,
+    "decision_rule": "score >= 0.35 is predicted Parasitized (1)",
+    "accuracy": 0.9281567489114659,
+    "precision_parasitized": 0.9595015576323987,
+    "recall_parasitized": 0.8940493468795355,
+    "f1_parasitized": 0.9256198347107437,
+    "roc_auc": 0.9683556821328271,
+    "confusion_matrix": {
+      "labels": [
+        "Uninfected (0)",
+        "Parasitized (1)"
+      ],
+      "rows": "actual class",
+      "columns": "predicted class",
+      "matrix": [
+        [
+          1989,
+          78
+        ],
+        [
+          219,
+          1848
+        ]
+      ],
+      "true_negatives": 1989,
+      "false_positives": 78,
+      "false_negatives": 219,
+      "true_positives": 1848,
+      "true_uninfected_predicted_uninfected": 1989,
+      "true_uninfected_predicted_parasitized": 78,
+      "true_parasitized_predicted_uninfected": 219,
+      "true_parasitized_predicted_parasitized": 1848
+    },
+    "samples": 4134
+  },
+  "inference_seconds": 6.0123115130008955,
+  "inference_timing_scope": "Time for model.predict over the test dataset, including reading and resizing the test images. Model loading is excluded.",
+  "environment": {
+    "device_request": "default",
+    "python": "3.12.3",
+    "executable": "/home/elzok/.venvs/malaria-prediction-tf/bin/python",
+    "platform": "Linux-6.6.87.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "visible_gpu_devices": [
+      "/physical_device:GPU:0"
+    ],
+    "gpu_names": [
+      "NVIDIA GeForce RTX 3060"
+    ],
+    "logical_devices": [
+      "/device:CPU:0",
+      "/device:GPU:0"
+    ],
+    "inference_device": "GPU",
+    "cuda_visible_devices": null
+  },
+  "predictions_file": "outputs/experiments/phase6/test_predictions.csv",
+  "scores_file": "outputs/experiments/phase6/test_scores.npy",
+  "predictions_file_sha256": "2f4fb404f0ebc880c475b1fc1c6be35d50579b6b6a3ff3dba921359094f272fd",
+  "scores_file_sha256": "771ad7470b181ab46795fe946c3e0b786a87b8e836e0ec7fbdcf97ae85871511",
+  "privacy": "Individual prediction records and group identifiers are stored locally for reproducibility. They are not intended for public display on the website.",
+  "test_set_role": "This is the single final evaluation of the fixed model and threshold. These results are not used to change the model, threshold, preprocessing, or test split."
+}

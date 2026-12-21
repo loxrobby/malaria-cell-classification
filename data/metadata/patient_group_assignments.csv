@@ -1,0 +1,202 @@
+mapping_key,patient_group_id,rule,classes,parasitized_images,uninfected_images
+C100P61ThinF,P061,patient_token_P,"['Parasitized', 'Uninfected']",57,68
+C101P62ThinF,P062,patient_token_P,"['Parasitized', 'Uninfected']",314,71
+C102P63ThinF,P063,patient_token_P,"['Parasitized', 'Uninfected']",35,68
+C103P64ThinF,P064,patient_token_P,"['Parasitized', 'Uninfected']",39,68
+C104P65ThinF,P065,patient_token_P,"['Parasitized', 'Uninfected']",10,72
+C105P66ThinF,P066,patient_token_P,"['Parasitized', 'Uninfected']",17,68
+C106P67ThinF,P067,patient_token_P,"['Parasitized', 'Uninfected']",13,66
+C107P68ThinF,P068,patient_token_P,"['Parasitized', 'Uninfected']",62,70
+C108P69ThinF,P069,patient_token_P,"['Parasitized', 'Uninfected']",20,69
+C109P70ThinF,P070,patient_token_P,"['Parasitized', 'Uninfected']",19,68
+C110P71ThinF,P071,patient_token_P,"['Parasitized', 'Uninfected']",24,69
+C111P72ThinF,P072,patient_token_P,"['Parasitized', 'Uninfected']",19,69
+C112P73ThinF,P073,patient_token_P,"['Parasitized', 'Uninfected']",16,63
+C113P74ThinF,P074,patient_token_P,"['Parasitized', 'Uninfected']",61,66
+C114P75ThinF,P075,patient_token_P,"['Parasitized', 'Uninfected']",14,67
+C115P76ThinF,P076,patient_token_P,"['Parasitized', 'Uninfected']",13,65
+C116P77ThinF,P077,patient_token_P,"['Parasitized', 'Uninfected']",414,68
+C117P78ThinF,P078,patient_token_P,"['Parasitized', 'Uninfected']",74,74
+C118P79ThinF,P079,patient_token_P,"['Parasitized', 'Uninfected']",283,70
+C119P80ThinF,P080,patient_token_P,"['Parasitized', 'Uninfected']",117,65
+C120P81ThinF,P081,patient_token_P,"['Parasitized', 'Uninfected']",96,68
+C121P82ThinF,P082,patient_token_P,"['Parasitized', 'Uninfected']",7,77
+C122P83ThinF,P083,patient_token_P,"['Parasitized', 'Uninfected']",6,69
+C123P84ThinF,P084,patient_token_P,"['Parasitized', 'Uninfected']",63,68
+C124P85ThinF,P085,patient_token_P,"['Parasitized', 'Uninfected']",47,67
+C125P86ThinF,P086,patient_token_P,"['Parasitized', 'Uninfected']",13,70
+C126P87ThinF,P087,patient_token_P,"['Parasitized', 'Uninfected']",51,69
+C127P88ThinF,P088,patient_token_P,"['Parasitized', 'Uninfected']",13,69
+C128P89ThinF,P089,patient_token_P,"['Parasitized', 'Uninfected']",136,70
+C129P90ThinF,P090,patient_token_P,"['Parasitized', 'Uninfected']",314,72
+C12NThinF,UKEY_C12NThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C130P91ThinF,P091,patient_token_P,"['Parasitized', 'Uninfected']",116,69
+C131P92ThinF,P092,patient_token_P,"['Parasitized', 'Uninfected']",50,69
+C132P93ThinF,P093,patient_token_P,"['Parasitized', 'Uninfected']",574,65
+C133P94ThinF,P094,patient_token_P,"['Parasitized', 'Uninfected']",282,65
+C134P95ThinF,P095,patient_token_P,"['Parasitized', 'Uninfected']",28,70
+C135P96ThinF,P096,patient_token_P,"['Parasitized', 'Uninfected']",12,64
+C136P97ThinF,P097,patient_token_P,"['Parasitized', 'Uninfected']",327,70
+C137P98ThinF,P098,patient_token_P,"['Parasitized', 'Uninfected']",332,76
+C138P99ThinF,P099,patient_token_P,"['Parasitized', 'Uninfected']",6,68
+C139P100ThinF,P100,patient_token_P,"['Parasitized', 'Uninfected']",19,67
+C13NThinF,UKEY_C13NThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C140P101ThinF,P101,patient_token_P,"['Parasitized', 'Uninfected']",98,69
+C141P102ThinF,P102,patient_token_P,"['Parasitized', 'Uninfected']",20,72
+C142P103ThinF,P103,patient_token_P,"['Parasitized', 'Uninfected']",14,71
+C143P104ThinF,P104,patient_token_P,"['Parasitized', 'Uninfected']",14,67
+C144P105ThinF,P105,patient_token_P,"['Parasitized', 'Uninfected']",80,68
+C145P106ThinF,P106,patient_token_P,"['Parasitized', 'Uninfected']",37,70
+C146P107ThinF,P107,patient_token_P,"['Parasitized', 'Uninfected']",41,70
+C147P108ThinF,P108,patient_token_P,"['Parasitized', 'Uninfected']",11,68
+C148P109ThinF,P109,patient_token_P,"['Parasitized', 'Uninfected']",25,68
+C149P110ThinF,P110,patient_token_P,"['Parasitized', 'Uninfected']",54,67
+C150P111ThinF,P111,patient_token_P,"['Parasitized', 'Uninfected']",1,67
+C151P112ThinF,P112,patient_token_P,"['Parasitized', 'Uninfected']",5,68
+C152P113ThinF,P113,patient_token_P,"['Parasitized', 'Uninfected']",10,70
+C153P114ThinF,P114,patient_token_P,"['Parasitized', 'Uninfected']",7,65
+C154P115ThinF,P115,patient_token_P,"['Parasitized', 'Uninfected']",24,67
+C155P116ThinF,P116,patient_token_P,"['Parasitized', 'Uninfected']",2,67
+C156P117ThinF,P117,patient_token_P,"['Parasitized', 'Uninfected']",31,68
+C157P118ThinF,P118,patient_token_P,"['Parasitized', 'Uninfected']",39,68
+C158P119ThinF,P119,patient_token_P,"['Parasitized', 'Uninfected']",49,68
+C159P120ThinF,P120,patient_token_P,"['Parasitized', 'Uninfected']",75,67
+C160P121ThinF,P121,patient_token_P,"['Parasitized', 'Uninfected']",5,68
+C161P122ThinF,P122,patient_token_P,"['Parasitized', 'Uninfected']",3,67
+C162P123ThinF,P123,patient_token_P,"['Parasitized', 'Uninfected']",17,67
+C163P124ThinF,P124,patient_token_P,"['Parasitized', 'Uninfected']",13,68
+C164P125ThinF,P125,patient_token_P,"['Parasitized', 'Uninfected']",28,69
+C165P126ThinF,P126,patient_token_P,"['Parasitized', 'Uninfected']",2,70
+C166P127ThinF,P127,patient_token_P,"['Parasitized', 'Uninfected']",33,68
+C167P128ReThinF,P128,patient_token_P,"['Parasitized', 'Uninfected']",91,67
+C168P129ThinF,P129,patient_token_P,"['Parasitized', 'Uninfected']",46,68
+C169P130ThinF,P130,patient_token_P,"['Parasitized', 'Uninfected']",10,72
+C170P131ThinF,P131,patient_token_P,"['Parasitized', 'Uninfected']",28,65
+C171P132ThinF,P132,patient_token_P,"['Parasitized', 'Uninfected']",13,71
+C172P133ThinF,P133,patient_token_P,"['Parasitized', 'Uninfected']",73,67
+C173P134NThinF,P134,patient_token_P,"['Parasitized', 'Uninfected']",21,67
+C174P135NThinF,P135,patient_token_P,"['Parasitized', 'Uninfected']",111,71
+C175P136NThinF,P136,patient_token_P,"['Parasitized', 'Uninfected']",124,68
+C176P137NThinF,P137,patient_token_P,"['Parasitized', 'Uninfected']",247,68
+C177P138NThinF,P138,patient_token_P,"['Parasitized', 'Uninfected']",41,71
+C178P139NThinF,P139,patient_token_P,"['Parasitized', 'Uninfected']",18,68
+C179P140ThinF,P140,patient_token_P,"['Parasitized', 'Uninfected']",131,66
+C180P141NThinF,P141,patient_token_P,"['Parasitized', 'Uninfected']",479,68
+C181P142ThinF,P142,patient_token_P,"['Parasitized', 'Uninfected']",176,69
+C182P143NThinF,P143,patient_token_P,"['Parasitized', 'Uninfected']",546,68
+C183P144NThinF,P144,patient_token_P,"['Parasitized', 'Uninfected']",133,70
+C184P145ThinF,P145,patient_token_P,"['Parasitized', 'Uninfected']",501,67
+C185P146ThinF,P146,patient_token_P,"['Parasitized', 'Uninfected']",13,68
+C186P147NThinF,P147,patient_token_P,"['Parasitized', 'Uninfected']",124,68
+C187P148NThinF,P148,patient_token_P,"['Parasitized', 'Uninfected']",21,70
+C188P149ThinF,P149,patient_token_P,"['Parasitized', 'Uninfected']",59,69
+C189P150ThinF,P150,patient_token_P,"['Parasitized', 'Uninfected']",166,74
+C1_thinF,UKEY_C1_thinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,70
+C201ThinF,UKEY_C201ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C202ThinF,UKEY_C202ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,65
+C203ThinF,UKEY_C203ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C204ThinF,UKEY_C204ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,67
+C205ThinF,UKEY_C205ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C206ThinF,UKEY_C206ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,71
+C207ThinF,UKEY_C207ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,70
+C208ThinF,UKEY_C208ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C209ThinF,UKEY_C209ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,71
+C210ThinF,UKEY_C210ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C211ThinF,UKEY_C211ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C212ThinF,UKEY_C212ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C213ThinF,UKEY_C213ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C214ThinF,UKEY_C214ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,67
+C215ThinF,UKEY_C215ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C216ThinF,UKEY_C216ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C217ThinF,UKEY_C217ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C218ThinF,UKEY_C218ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C219ThinF,UKEY_C219ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,66
+C220ThinF,UKEY_C220ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C221ThinF,UKEY_C221ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,70
+C222ThinF,UKEY_C222ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C223ThinF,UKEY_C223ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C224ThinF,UKEY_C224ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,67
+C225ThinF,UKEY_C225ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,67
+C226ThinF,UKEY_C226ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C227ThinF,UKEY_C227ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C228ThinF,UKEY_C228ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,66
+C229ThinF,UKEY_C229ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C230ThinF,UKEY_C230ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C231ThinF,UKEY_C231ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,70
+C232ThinF,UKEY_C232ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C233ThinF,UKEY_C233ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C234ThinF,UKEY_C234ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,65
+C235ThinF,UKEY_C235ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C236ThinF,UKEY_C236ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C237ThinF,UKEY_C237ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C238NThinF,UKEY_C238NThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,70
+C239ThinF,UKEY_C239ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C240ThinF,UKEY_C240ThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,65
+C241NThinF,UKEY_C241NThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,68
+C2NThinF,UKEY_C2NThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C33P1thinF,P001,patient_token_P,"['Parasitized', 'Uninfected']",25,77
+C37BP2_thinF,P002,patient_token_P,"['Parasitized', 'Uninfected']",14,68
+C38P3thinF_original,P003,patient_token_P,"['Parasitized', 'Uninfected']",6,69
+C39P4thinF_original,P004,patient_token_P,"['Parasitized', 'Uninfected']",616,71
+C3thin_original,UKEY_C3thin_original,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C42P5thin_original,P005,patient_token_P,"['Parasitized', 'Uninfected']",6,70
+C45P6ThinF,P006,patient_token_P,"['Parasitized', 'Uninfected']",96,71
+C46P7ThinF,P007,patient_token_P,"['Parasitized', 'Uninfected']",129,69
+C47P8thinOriginalOlympusCX21,P008,patient_token_P8_microscope_merge,"['Parasitized', 'Uninfected']",2,65
+C47P8thin_Original_Motic,P008,patient_token_P8_microscope_merge,"['Parasitized', 'Uninfected']",8,69
+C48P9thinF,P009,patient_token_P,"['Parasitized', 'Uninfected']",323,68
+C49P10thinF,P010,patient_token_P,"['Parasitized', 'Uninfected']",37,67
+C4thin_original,UKEY_C4thin_original,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,67
+C50P11thinF,P011,patient_token_P,"['Parasitized', 'Uninfected']",33,67
+C51AP12thinF,P012,patient_token_P,"['Parasitized', 'Uninfected']",142,69
+C52P13thinF,P013,patient_token_P,"['Parasitized', 'Uninfected']",37,70
+C53P14thinF,P014,patient_token_P,"['Parasitized', 'Uninfected']",3,68
+C54P15thinF,P015,patient_token_P,"['Parasitized', 'Uninfected']",6,69
+C55P16thinF,P016,patient_token_P,"['Parasitized', 'Uninfected']",4,71
+C56P17thinF,P017,patient_token_P,"['Parasitized', 'Uninfected']",17,68
+C57P18thinF,P018,patient_token_P,"['Parasitized', 'Uninfected']",5,68
+C58P19thinF,P019,patient_token_P,"['Parasitized', 'Uninfected']",1,69
+C59P20thinF,P020,patient_token_P,"['Parasitized', 'Uninfected']",507,68
+C5NThinF,UKEY_C5NThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,69
+C60P21thinF,P021,patient_token_P,"['Parasitized', 'Uninfected']",142,69
+C61P22N_ThinF,P022,patient_token_P,"['Parasitized', 'Uninfected']",4,71
+C62P23N_ThinF,P023,patient_token_P,"['Parasitized', 'Uninfected']",40,69
+C63P24N_ThinF,P024,patient_token_P,"['Parasitized', 'Uninfected']",50,68
+C64P25N_ThinF,P025,patient_token_P,"['Parasitized', 'Uninfected']",10,69
+C65P26N_ThinF,P026,patient_token_P,"['Parasitized', 'Uninfected']",23,71
+C66P27N_ThinF,P027,patient_token_P,"['Parasitized', 'Uninfected']",89,66
+C67P28N_ThinF,P028,patient_token_P,"['Parasitized', 'Uninfected']",63,67
+C68P29N_ThinF,P029,patient_token_P,"['Parasitized', 'Uninfected']",633,69
+C69P30N_ThinF,P030,patient_token_P,"['Parasitized', 'Uninfected']",8,68
+C6NThinF,UKEY_C6NThinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,70
+C70P31_ThinF,P031,patient_token_P,"['Parasitized', 'Uninfected']",229,76
+C71P32_ThinF,P032,patient_token_P,"['Parasitized', 'Uninfected']",9,70
+C72P33_ThinF,P033,patient_token_P,"['Parasitized', 'Uninfected']",6,71
+C73P34_ThinF,P034,patient_token_P,"['Parasitized', 'Uninfected']",3,70
+C74P35_ThinF,P035,patient_token_P,"['Parasitized', 'Uninfected']",41,70
+C75P36_ThinF,P036,patient_token_P,"['Parasitized', 'Uninfected']",8,65
+C76P37ThinF,P037,patient_token_P,"['Parasitized', 'Uninfected']",72,68
+C77P38ThinF,P038,patient_token_P,"['Parasitized', 'Uninfected']",20,67
+C78P39ThinF,P039,patient_token_P,"['Parasitized', 'Uninfected']",41,71
+C79P40ThinF,P040,patient_token_P,"['Parasitized', 'Uninfected']",7,69
+C7NthinF,UKEY_C7NthinF,uninfected_only_mapping_key_without_patient_token,['Uninfected'],0,67
+C80P41ThinF,P041,patient_token_P,"['Parasitized', 'Uninfected']",268,66
+C81P42ThinF,P042,patient_token_P,"['Parasitized', 'Uninfected']",63,64
+C82P43ThinF,P043,patient_token_P,"['Parasitized', 'Uninfected']",234,65
+C83P44ThinF,P044,patient_token_P,"['Parasitized', 'Uninfected']",3,70
+C84P45ThinF,P045,patient_token_P,"['Parasitized', 'Uninfected']",262,69
+C85P46ThinF,P046,patient_token_P,"['Parasitized', 'Uninfected']",19,69
+C86P47ThinF,P047,patient_token_P,"['Parasitized', 'Uninfected']",4,68
+C87P48ThinF,P048,patient_token_P,"['Parasitized', 'Uninfected']",25,70
+C88P49ThinF,P049,patient_token_P,"['Parasitized', 'Uninfected']",12,70
+C89P50ThinF,P050,patient_token_P,"['Parasitized', 'Uninfected']",67,70
+C90P51ThinF,P051,patient_token_P,"['Parasitized', 'Uninfected']",9,69
+C91P52ThinF,P052,patient_token_P,"['Parasitized', 'Uninfected']",264,69
+C92P53ThinF,P053,patient_token_P,"['Parasitized', 'Uninfected']",26,67
+C93P54ThinF,P054,patient_token_P,"['Parasitized', 'Uninfected']",85,68
+C94P55ThinF,P055,patient_token_P,"['Parasitized', 'Uninfected']",9,70
+C95P56ThinF,P056,patient_token_P,"['Parasitized', 'Uninfected']",24,68
+C96P57ThinF,P057,patient_token_P,"['Parasitized', 'Uninfected']",19,67
+C97P58ThinF,P058,patient_token_P,"['Parasitized', 'Uninfected']",245,65
+C98P59ThinF,P059,patient_token_P,"['Parasitized', 'Uninfected']",39,69
+C99P60ThinF,P060,patient_token_P,"['Parasitized', 'Uninfected']",564,68

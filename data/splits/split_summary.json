@@ -1,0 +1,92 @@
+{
+  "split_action": "overwritten",
+  "method": {
+    "method_name": "stratum_group_quotas",
+    "seed": 42,
+    "description": "Whole canonical patient groups are assigned to one split. Groups are separated into strata by class composition: groups with both classes, and groups with only uninfected images. Each stratum receives group-count quotas for training, validation, and test by the largest-remainder rule applied to the 70/15/15 targets. Ties in the fractional remainders are broken by the split order training, validation, test. Within each stratum, group IDs are sorted, shuffled with a seed derived from 42, and ordered from largest to smallest by image count. Each group is placed in the split with the lowest objective among the splits whose quota for that stratum is not yet full. The objective is the sum of squared relative deviations from the 70/15/15 targets for total images, uninfected images, parasitized images, and number of groups, plus the squared relative deviations of each stratum's group counts from its quotas. A deterministic local search then swaps two groups from the same stratum that are in different splits whenever that lowers the objective. Swaps within a stratum preserve the quotas. Moves of a single group between splits are not used, because they would change the quota counts. Exact-duplicate groups that connect different patient groups would be joined into one split unit before assignment. Model performance is not used.",
+    "stratum_group_quotas": {
+      "both_classes": {
+        "train": 105,
+        "validation": 23,
+        "test": 22
+      },
+      "uninfected_only": {
+        "train": 35,
+        "validation": 8,
+        "test": 7
+      }
+    },
+    "adopted_in": "Phase 4, before model training",
+    "selection_basis": "Group composition rule proposed by the phase 3 split review; model performance was not used.",
+    "test_split_frozen_before_training": true,
+    "previous_split_archive": "data/splits/archive/phase2_patient_aware_split",
+    "split_units": 200,
+    "duplicate_relationships_joining_patient_groups": [],
+    "remaining_uncertainty": "The 50 uninfected-only mapping keys have no patient token. Each is treated as its own group. The mapping files do not independently establish that these keys represent 50 different people.",
+    "split_file_sha256": {
+      "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+      "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+      "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+    },
+    "actual_stratum_group_counts": {
+      "both_classes": {
+        "train": 105,
+        "validation": 23,
+        "test": 22
+      },
+      "uninfected_only": {
+        "train": 35,
+        "validation": 8,
+        "test": 7
+      }
+    },
+    "actual_counts_match_quotas": true
+  },
+  "summary": {
+    "total_images": 27558,
+    "splits": {
+      "train": {
+        "images": 19290,
+        "patient_groups": 140,
+        "mapping_keys": 140,
+        "uninfected_images": 9645,
+        "parasitized_images": 9645,
+        "uninfected_percentage_of_split": 50.0,
+        "parasitized_percentage_of_split": 50.0,
+        "target_fraction": 0.7,
+        "actual_fraction": 0.7,
+        "target_images": 19290.6,
+        "groups_with_both_classes": 105,
+        "uninfected_only_groups": 35
+      },
+      "validation": {
+        "images": 4134,
+        "patient_groups": 31,
+        "mapping_keys": 31,
+        "uninfected_images": 2067,
+        "parasitized_images": 2067,
+        "uninfected_percentage_of_split": 50.0,
+        "parasitized_percentage_of_split": 50.0,
+        "target_fraction": 0.15,
+        "actual_fraction": 0.15,
+        "target_images": 4133.7,
+        "groups_with_both_classes": 23,
+        "uninfected_only_groups": 8
+      },
+      "test": {
+        "images": 4134,
+        "patient_groups": 29,
+        "mapping_keys": 30,
+        "uninfected_images": 2067,
+        "parasitized_images": 2067,
+        "uninfected_percentage_of_split": 50.0,
+        "parasitized_percentage_of_split": 50.0,
+        "target_fraction": 0.15,
+        "actual_fraction": 0.15,
+        "target_images": 4133.7,
+        "groups_with_both_classes": 22,
+        "uninfected_only_groups": 7
+      }
+    }
+  }
+}

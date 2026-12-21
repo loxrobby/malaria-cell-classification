@@ -1,0 +1,64 @@
+{
+  "phase": 6,
+  "record": "Fixed model selection, written before final test evaluation",
+  "selection_timestamp_utc": "2026-12-21T16:56:04.634994+00:00",
+  "model": "custom_cnn",
+  "architecture": "Phase 4 custom CNN trained with baseline augmentation, with embedded preprocessing layer scale_to_0_1",
+  "checkpoint": "outputs/checkpoints/custom_cnn/best.keras",
+  "checkpoint_sha256": "4c9f57034d5258d96676178747eb9aed89296e3954d49d1b0f27ed71d4c7bec4",
+  "checkpoint_size_bytes": 3092364,
+  "threshold": 0.35,
+  "decision_rule": "score >= 0.35 means Parasitized (1); score < 0.35 means Uninfected (0)",
+  "class_mapping": {
+    "0": "Uninfected",
+    "1": "Parasitized"
+  },
+  "split_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "preprocessing_contract": {
+    "decode": "Decode the PNG as RGB with 3 channels.",
+    "resize": "Resize to 224 x 224 with bilinear interpolation, TensorFlow tf.image.resize, antialias=False.",
+    "aspect_ratio": "Resizing a non-square image to a square changes its aspect ratio, as during training and validation.",
+    "input_to_model": "Float32 RGB tensor shaped (batch, 224, 224, 3), pixel values from 0 to 255.",
+    "embedded_preprocessing": "The first model layer, scale_to_0_1, is Rescaling(1/255) and divides the input by 255 once, giving values from 0 to 1.",
+    "external_scaling": "Do not divide by 255 before calling the model. The model performs that division itself.",
+    "augmentation": "No random augmentation during validation, test, or inference.",
+    "inference_mode": "Call the model with predict or with training=False, so dropout is inactive and batch normalization uses its stored statistics.",
+    "output": "One sigmoid score from 0 to 1. Higher scores indicate stronger model evidence for the parasitized class.",
+    "decision_rule": "score >= 0.35 means Parasitized (1). score < 0.35 means Uninfected (0).",
+    "score_interpretation": "The score is the model's sigmoid output. It is not a clinically calibrated probability."
+  },
+  "input": {
+    "color": "RGB",
+    "height": 224,
+    "width": 224,
+    "channels": 3,
+    "pixel_range": "0 to 255",
+    "dtype": "float32"
+  },
+  "selection_rationale": [
+    "On validation data at threshold 0.35, the custom CNN achieved accuracy 0.9620, parasitized recall 0.9676, and parasitized F1 0.9622.",
+    "Its checkpoint is 3,092,364 bytes, approximately 2.95 MiB.",
+    "It is relatively simple to explain and suitable for a lightweight deployment.",
+    "Fine-tuned ResNet50 had higher validation accuracy at threshold 0.5, 96.40%, but lower parasitized recall at that threshold, 94.34%, and a checkpoint of 214,678,648 bytes containing optimizer state.",
+    "The threshold was chosen using validation data by the Phase 5 selection rule and may overfit that set."
+  ],
+  "validation_results_used_for_selection": {
+    "split": "validation",
+    "threshold": 0.35,
+    "accuracy": 0.9620222544750847,
+    "precision_parasitized": 0.9569377990430622,
+    "recall_parasitized": 0.9675858732462506,
+    "f1_parasitized": 0.9622323791195573,
+    "roc_auc": 0.9907381856337137,
+    "source": "outputs/experiments/phase5/threshold_analysis.csv and outputs/experiments/custom_cnn/validation_scores.npy"
+  },
+  "phase5_recommendation": "outputs/experiments/phase5/candidate_recommendation.json",
+  "pre_evaluation_checks": "outputs/experiments/phase6/pre_evaluation_checks.json",
+  "score_tolerance_for_validation_reproduction": 0.01,
+  "test_images_loaded_for_model_evaluation_before_this_record": false,
+  "change_policy": "After test results are seen, the model, threshold, preprocessing, and test split are not changed in response to those results."
+}

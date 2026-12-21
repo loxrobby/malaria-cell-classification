@@ -1,0 +1,211 @@
+{
+  "created_utc": "2026-12-21T16:59:18.110296+00:00",
+  "source_checkpoint": "outputs/checkpoints/custom_cnn/best.keras",
+  "source_checkpoint_sha256": "4c9f57034d5258d96676178747eb9aed89296e3954d49d1b0f27ed71d4c7bec4",
+  "source_checkpoint_size_bytes": 3092364,
+  "source_archive": {
+    "archive_members": [
+      "metadata.json",
+      "config.json",
+      "model.weights.h5"
+    ],
+    "weights_top_level_groups": [
+      "layers",
+      "optimizer",
+      "vars"
+    ],
+    "contains_optimizer_state": true,
+    "contains_compile_config": true
+  },
+  "final_model": "model/final_model.keras",
+  "final_model_sha256": "c0ae924827e430a16b5ae24151765e7f5d5e641871e00d4b0d49770130ba4c9e",
+  "final_model_size_bytes": 1081161,
+  "final_archive": {
+    "archive_members": [
+      "metadata.json",
+      "config.json",
+      "model.weights.h5"
+    ],
+    "weights_top_level_groups": [
+      "layers",
+      "vars"
+    ],
+    "contains_optimizer_state": false,
+    "contains_compile_config": true
+  },
+  "saving_method": "The source weights were copied into an uncompiled instance of the same custom CNN architecture, and that uncompiled model was saved. An earlier save of the compiled checkpoint with include_optimizer=False retained the optimizer state in Keras 3.16.0, so that method was replaced.",
+  "previous_export_replaced_for_optimizer_state": {
+    "sha256": "224fe449d10f1d8fecadb8d61c587786b78ffd17bee74f62376cb395d7f99795",
+    "size_bytes": 3091587,
+    "contains_optimizer_state": true,
+    "note": "First export, saved from the compiled checkpoint with include_optimizer=False. The archive still contained optimizer state. It was replaced by the uncompiled export. This packaging change did not involve the test set."
+  },
+  "technical_error_during_export": "After the uncompiled model was written, the export command stopped with AttributeError because an uncompiled Keras model has no optimizer attribute. The same error stopped the first reload-check attempts. The attribute lookup was changed to getattr, and the export and reload checks were repeated on validation data. Log: outputs/tmp/phase6_export_uncompiled.log. The test evaluation was not repeated.",
+  "weights_identical_to_source_checkpoint": true,
+  "final_model_structure": {
+    "model_name": "custom_cnn",
+    "input_shape": [
+      null,
+      224,
+      224,
+      3
+    ],
+    "output_shape": [
+      null,
+      1
+    ],
+    "input_layer_name": "image_rgb_0_255",
+    "layer_names": [
+      "image_rgb_0_255",
+      "scale_to_0_1",
+      "conv1",
+      "batch_norm1",
+      "relu1",
+      "max_pool1",
+      "conv2",
+      "batch_norm2",
+      "relu2",
+      "max_pool2",
+      "conv3",
+      "batch_norm3",
+      "relu3",
+      "max_pool3",
+      "conv4",
+      "batch_norm4",
+      "relu4",
+      "max_pool4",
+      "global_average_pool",
+      "dropout_1",
+      "dense_64",
+      "dropout_2",
+      "parasitized_probability"
+    ],
+    "layer_classes": [
+      "InputLayer",
+      "Rescaling",
+      "Conv2D",
+      "BatchNormalization",
+      "Activation",
+      "MaxPooling2D",
+      "Conv2D",
+      "BatchNormalization",
+      "Activation",
+      "MaxPooling2D",
+      "Conv2D",
+      "BatchNormalization",
+      "Activation",
+      "MaxPooling2D",
+      "Conv2D",
+      "BatchNormalization",
+      "Activation",
+      "MaxPooling2D",
+      "GlobalAveragePooling2D",
+      "Dropout",
+      "Dense",
+      "Dropout",
+      "Dense"
+    ],
+    "preprocessing_layers": [
+      "scale_to_0_1"
+    ],
+    "scaling_factor": 0.00392156862745098,
+    "scaling_offset": 0.0,
+    "random_augmentation_layers": [],
+    "dropout_layers": [
+      "dropout_1",
+      "dropout_2"
+    ],
+    "output_layer_name": "parasitized_probability",
+    "output_activation": "sigmoid",
+    "optimizer_present_after_load": false,
+    "total_parameters": 250209
+  },
+  "same_process_validation_comparison_with_source": {
+    "samples": 4134,
+    "maximum_absolute_score_difference": 0.0,
+    "mean_absolute_score_difference": 0.0,
+    "median_absolute_score_difference": 0.0,
+    "tolerance": 0.01,
+    "within_tolerance": true,
+    "changed_classes_at_threshold_0_35": 0,
+    "changed_classes_at_threshold_0_5": 0,
+    "reference_scores_of_changed_classes_at_0_35": []
+  },
+  "same_process_validation_comparison_with_saved_validation_scores": {
+    "samples": 4134,
+    "maximum_absolute_score_difference": 0.0002823770046234131,
+    "mean_absolute_score_difference": 7.119655485675424e-06,
+    "median_absolute_score_difference": 1.705717295408249e-06,
+    "tolerance": 0.01,
+    "within_tolerance": true,
+    "changed_classes_at_threshold_0_35": 0,
+    "changed_classes_at_threshold_0_5": 0,
+    "reference_scores_of_changed_classes_at_0_35": []
+  },
+  "validation_examples_closest_to_threshold": {
+    "count": 50,
+    "maximum_distance_from_0_35": 0.08540958166122437,
+    "minimum_distance_from_0_35": 0.0011216998100280762,
+    "class_decisions_match_source": true
+  },
+  "repeated_inference_maximum_difference": 0.0,
+  "validation_metrics_final_model_at_0_35": {
+    "threshold": 0.35,
+    "decision_rule": "score >= 0.35 is predicted Parasitized (1)",
+    "accuracy": 0.9620222544750847,
+    "precision_parasitized": 0.9569377990430622,
+    "recall_parasitized": 0.9675858732462506,
+    "f1_parasitized": 0.9622323791195573,
+    "roc_auc": 0.9907379515781082,
+    "confusion_matrix": {
+      "labels": [
+        "Uninfected (0)",
+        "Parasitized (1)"
+      ],
+      "rows": "actual class",
+      "columns": "predicted class",
+      "matrix": [
+        [
+          1977,
+          90
+        ],
+        [
+          67,
+          2000
+        ]
+      ],
+      "true_negatives": 1977,
+      "false_positives": 90,
+      "false_negatives": 67,
+      "true_positives": 2000,
+      "true_uninfected_predicted_uninfected": 1977,
+      "true_uninfected_predicted_parasitized": 90,
+      "true_parasitized_predicted_uninfected": 67,
+      "true_parasitized_predicted_parasitized": 2000
+    },
+    "samples": 4134
+  },
+  "environment": {
+    "device_request": "default",
+    "python": "3.12.3",
+    "executable": "/home/elzok/.venvs/malaria-prediction-tf/bin/python",
+    "platform": "Linux-6.6.87.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "visible_gpu_devices": [
+      "/physical_device:GPU:0"
+    ],
+    "gpu_names": [
+      "NVIDIA GeForce RTX 3060"
+    ],
+    "logical_devices": [
+      "/device:CPU:0",
+      "/device:GPU:0"
+    ],
+    "inference_device": "GPU",
+    "cuda_visible_devices": null
+  },
+  "evaluation_split": "validation",
+  "test_split_used_for_reload_checks": false
+}

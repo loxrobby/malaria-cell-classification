@@ -1,0 +1,334 @@
+{
+  "phase": 6,
+  "passed": true,
+  "failures": [],
+  "test_images_loaded_for_model_evaluation": false,
+  "checks": {
+    "started_utc": "2026-12-21T16:37:39.138567+00:00",
+    "split_sha256": {
+      "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+      "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+      "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+    },
+    "split_hashes_match_frozen": true,
+    "mapping_coverage": {
+      "passed": true,
+      "failures": [],
+      "classes": {
+        "Parasitized": {
+          "local_png_files": 13779,
+          "local_png_files_mapped_exactly_once": 13779,
+          "local_png_files_without_mapping": 0,
+          "mapped_filenames_missing_from_disk": 0
+        },
+        "Uninfected": {
+          "local_png_files": 13779,
+          "local_png_files_mapped_exactly_once": 13779,
+          "local_png_files_without_mapping": 0,
+          "mapped_filenames_missing_from_disk": 0
+        }
+      }
+    },
+    "leakage": {
+      "passed": true,
+      "checks": {
+        "same_image_path_in_multiple_splits": true,
+        "same_patient_group_in_multiple_splits": true,
+        "same_original_mapping_key_in_multiple_splits": true,
+        "same_exact_duplicate_group_in_multiple_splits": true,
+        "image_missing_from_assigned_dataset": true,
+        "class_label_inconsistent_with_label_mapping": true,
+        "class_absent_from_split": true,
+        "same_source_image_in_multiple_splits": true,
+        "split_paths_exist_and_are_relative": true
+      }
+    },
+    "independent_split_verification": {
+      "passed": true,
+      "failures": [],
+      "composition": {
+        "train": {
+          "images": 19290,
+          "uninfected": 9645,
+          "parasitized": 9645,
+          "canonical_groups": 140,
+          "mapping_keys": 140,
+          "both_class_groups": 105,
+          "uninfected_only_groups": 35,
+          "uninfected_images_from_uninfected_only_groups": 2404,
+          "share_of_uninfected_images_from_uninfected_only_groups": 0.24924831518921722
+        },
+        "validation": {
+          "images": 4134,
+          "uninfected": 2067,
+          "parasitized": 2067,
+          "canonical_groups": 31,
+          "mapping_keys": 31,
+          "both_class_groups": 23,
+          "uninfected_only_groups": 8,
+          "uninfected_images_from_uninfected_only_groups": 535,
+          "share_of_uninfected_images_from_uninfected_only_groups": 0.25882922109337203
+        },
+        "test": {
+          "images": 4134,
+          "uninfected": 2067,
+          "parasitized": 2067,
+          "canonical_groups": 29,
+          "mapping_keys": 30,
+          "both_class_groups": 22,
+          "uninfected_only_groups": 7,
+          "uninfected_images_from_uninfected_only_groups": 476,
+          "share_of_uninfected_images_from_uninfected_only_groups": 0.23028543783260763
+        }
+      },
+      "split_file_sha256": {
+        "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+        "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+        "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+      }
+    },
+    "development_pipeline_test_guard": {
+      "test_rows_refused": true,
+      "test_rows_refusal": "Split 'test' is not available during model development. Only training and validation are loaded before the final evaluation.",
+      "test_dataset_refused": true,
+      "test_dataset_refusal": "Split 'test' is not available during model development. Only training and validation are loaded before the final evaluation."
+    },
+    "checkpoint_exists": true,
+    "checkpoint_sha256": "4c9f57034d5258d96676178747eb9aed89296e3954d49d1b0f27ed71d4c7bec4",
+    "checkpoint_size_bytes": 3092364,
+    "checkpoint_matches_phase5_hash": true,
+    "model_loaded": true,
+    "model_structure": {
+      "model_name": "custom_cnn",
+      "input_shape": [
+        null,
+        224,
+        224,
+        3
+      ],
+      "output_shape": [
+        null,
+        1
+      ],
+      "input_layer_name": "image_rgb_0_255",
+      "layer_names": [
+        "image_rgb_0_255",
+        "scale_to_0_1",
+        "conv1",
+        "batch_norm1",
+        "relu1",
+        "max_pool1",
+        "conv2",
+        "batch_norm2",
+        "relu2",
+        "max_pool2",
+        "conv3",
+        "batch_norm3",
+        "relu3",
+        "max_pool3",
+        "conv4",
+        "batch_norm4",
+        "relu4",
+        "max_pool4",
+        "global_average_pool",
+        "dropout_1",
+        "dense_64",
+        "dropout_2",
+        "parasitized_probability"
+      ],
+      "layer_classes": [
+        "InputLayer",
+        "Rescaling",
+        "Conv2D",
+        "BatchNormalization",
+        "Activation",
+        "MaxPooling2D",
+        "Conv2D",
+        "BatchNormalization",
+        "Activation",
+        "MaxPooling2D",
+        "Conv2D",
+        "BatchNormalization",
+        "Activation",
+        "MaxPooling2D",
+        "Conv2D",
+        "BatchNormalization",
+        "Activation",
+        "MaxPooling2D",
+        "GlobalAveragePooling2D",
+        "Dropout",
+        "Dense",
+        "Dropout",
+        "Dense"
+      ],
+      "preprocessing_layers": [
+        "scale_to_0_1"
+      ],
+      "scaling_factor": 0.00392156862745098,
+      "scaling_offset": 0.0,
+      "random_augmentation_layers": [],
+      "dropout_layers": [
+        "dropout_1",
+        "dropout_2"
+      ],
+      "output_layer_name": "parasitized_probability",
+      "output_activation": "sigmoid",
+      "optimizer_present_after_load": true,
+      "total_parameters": 250209
+    },
+    "labels": {
+      "class_labels": {
+        "Uninfected": 0,
+        "Parasitized": 1
+      },
+      "validation_rows_inconsistent_with_class_name": 0,
+      "expected": {
+        "0": "Uninfected",
+        "1": "Parasitized"
+      }
+    },
+    "preprocessing": {
+      "validation_input_minimum": 0.0,
+      "validation_input_maximum": 241.83291625976562,
+      "maximum_difference_between_layer_output_and_input_divided_by_255": 5.960464477539063e-08,
+      "processed_minimum": 0.0,
+      "processed_maximum": 0.9483644366264343,
+      "preprocessing_layer_count": 1
+    },
+    "deterministic_inference": {
+      "repeated_call_training_false_maximum_difference": 0.0,
+      "call_training_false_vs_predict_maximum_difference": 0.00045152008533477783,
+      "random_augmentation_layers_in_model": [],
+      "dropout_layers": [
+        "dropout_1",
+        "dropout_2"
+      ],
+      "validation_dataset_augmentation": false
+    },
+    "validation_reproduction": {
+      "samples": 4134,
+      "maximum_absolute_score_difference": 0.0002823770046234131,
+      "mean_absolute_score_difference": 7.11948446723095e-06,
+      "median_absolute_score_difference": 1.705717295408249e-06,
+      "tolerance": 0.01,
+      "within_tolerance": true,
+      "changed_classes_at_threshold_0_35": 0,
+      "changed_classes_at_threshold_0_5": 0,
+      "reference_scores_of_changed_classes_at_0_35": [],
+      "repeated_prediction_maximum_difference": 0.0,
+      "saved_scores_file": "outputs/experiments/custom_cnn/validation_scores.npy",
+      "saved_validation_metrics_at_0_35": {
+        "threshold": 0.35,
+        "decision_rule": "score >= 0.35 is predicted Parasitized (1)",
+        "accuracy": 0.9620222544750847,
+        "precision_parasitized": 0.9569377990430622,
+        "recall_parasitized": 0.9675858732462506,
+        "f1_parasitized": 0.9622323791195573,
+        "roc_auc": 0.9907381856337137,
+        "confusion_matrix": {
+          "labels": [
+            "Uninfected (0)",
+            "Parasitized (1)"
+          ],
+          "rows": "actual class",
+          "columns": "predicted class",
+          "matrix": [
+            [
+              1977,
+              90
+            ],
+            [
+              67,
+              2000
+            ]
+          ],
+          "true_negatives": 1977,
+          "false_positives": 90,
+          "false_negatives": 67,
+          "true_positives": 2000,
+          "true_uninfected_predicted_uninfected": 1977,
+          "true_uninfected_predicted_parasitized": 90,
+          "true_parasitized_predicted_uninfected": 67,
+          "true_parasitized_predicted_parasitized": 2000
+        },
+        "samples": 4134
+      },
+      "reloaded_validation_metrics_at_0_35": {
+        "threshold": 0.35,
+        "decision_rule": "score >= 0.35 is predicted Parasitized (1)",
+        "accuracy": 0.9620222544750847,
+        "precision_parasitized": 0.9569377990430622,
+        "recall_parasitized": 0.9675858732462506,
+        "f1_parasitized": 0.9622323791195573,
+        "roc_auc": 0.9907379515781082,
+        "confusion_matrix": {
+          "labels": [
+            "Uninfected (0)",
+            "Parasitized (1)"
+          ],
+          "rows": "actual class",
+          "columns": "predicted class",
+          "matrix": [
+            [
+              1977,
+              90
+            ],
+            [
+              67,
+              2000
+            ]
+          ],
+          "true_negatives": 1977,
+          "false_positives": 90,
+          "false_negatives": 67,
+          "true_positives": 2000,
+          "true_uninfected_predicted_uninfected": 1977,
+          "true_uninfected_predicted_parasitized": 90,
+          "true_parasitized_predicted_uninfected": 67,
+          "true_parasitized_predicted_parasitized": 2000
+        },
+        "samples": 4134
+      }
+    },
+    "threshold_direction": {
+      "mean_score_uninfected_validation": 0.05246813967823982,
+      "mean_score_parasitized_validation": 0.9277922511100769,
+      "higher_score_associated_with_parasitized": true,
+      "rule": "score >= 0.35 is classified as Parasitized (1)"
+    },
+    "phase5_record_verification": {
+      "recommended_candidate": "custom_cnn",
+      "recommended_checkpoint": "outputs/checkpoints/custom_cnn/best.keras",
+      "proposed_threshold": 0.35,
+      "phase5_test_split_used": false,
+      "validation_at_0_35": {
+        "accuracy": 0.9620222544750847,
+        "precision_parasitized": 0.9569377990430622,
+        "recall_parasitized": 0.9675858732462506,
+        "f1_parasitized": 0.9622323791195573
+      }
+    },
+    "environment": {
+      "device_request": "default",
+      "python": "3.12.3",
+      "executable": "/home/elzok/.venvs/malaria-prediction-tf/bin/python",
+      "platform": "Linux-6.6.87.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+      "tensorflow": "2.22.0",
+      "keras": "3.16.0",
+      "numpy": "2.5.5",
+      "visible_gpu_devices": [
+        "/physical_device:GPU:0"
+      ],
+      "gpu_names": [
+        "NVIDIA GeForce RTX 3060"
+      ],
+      "logical_devices": [
+        "/device:CPU:0",
+        "/device:GPU:0"
+      ],
+      "inference_device": "GPU",
+      "cuda_visible_devices": null
+    },
+    "finished_utc": "2026-12-21T16:56:04.631086+00:00"
+  }
+}

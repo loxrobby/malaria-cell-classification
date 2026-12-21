@@ -1,0 +1,433 @@
+{
+  "evaluation_split": "test",
+  "source_predictions": "outputs/experiments/phase6/test_predictions.csv",
+  "source_predictions_sha256": "2f4fb404f0ebc880c475b1fc1c6be35d50579b6b6a3ff3dba921359094f272fd",
+  "threshold": 0.35,
+  "test_images": 4134,
+  "canonical_patient_groups": 29,
+  "original_mapping_keys": 30,
+  "groups_with_both_classes": 22,
+  "groups_with_only_uninfected_images": 7,
+  "groups_with_only_parasitized_images": 0,
+  "group_image_counts": {
+    "groups": 29,
+    "mean": 142.55172413793105,
+    "minimum": 66.0,
+    "first_quartile": 71.0,
+    "median": 100.0,
+    "third_quartile": 132.0,
+    "maximum": 687.0
+  },
+  "largest_group": {
+    "patient_group_id": "P004",
+    "images": 687,
+    "share_of_test_images": 0.16618287373004353,
+    "uninfected_images": 71,
+    "parasitized_images": 616,
+    "accuracy": 0.9461426491994177
+  },
+  "largest_three_groups_share_of_test_images": 0.358974358974359,
+  "largest_five_groups_share_of_test_images": 0.45041122399612965,
+  "largest_group_share_of_parasitized_test_images": 0.2980164489598452,
+  "largest_three_groups_share_of_parasitized_test_images": 0.6178035800677311,
+  "largest_group_by_parasitized_images": {
+    "patient_group_id": "P004",
+    "parasitized_images": 616
+  },
+  "group_accuracy": {
+    "groups": 29,
+    "mean": 0.9424078338706067,
+    "minimum": 0.7634854771784232,
+    "first_quartile": 0.9411764705882353,
+    "median": 0.9583333333333334,
+    "third_quartile": 0.9761904761904762,
+    "maximum": 1.0
+  },
+  "image_weighted_mean_of_group_accuracies": 0.9281567489114659,
+  "group_parasitized_recall": {
+    "groups": 22,
+    "mean": 0.8826433027226489,
+    "minimum": 0.3939393939393939,
+    "first_quartile": 0.865079365079365,
+    "median": 0.9612499999999999,
+    "third_quartile": 0.9830012650221379,
+    "maximum": 1.0,
+    "not_applicable_groups": 7,
+    "support": "Computed only for groups that contain parasitized images."
+  },
+  "group_uninfected_specificity": {
+    "groups": 29,
+    "mean": 0.9615402692471694,
+    "minimum": 0.7605633802816901,
+    "first_quartile": 0.9558823529411765,
+    "median": 0.9705882352941176,
+    "third_quartile": 0.9857142857142858,
+    "maximum": 1.0,
+    "not_applicable_groups": 0,
+    "support": "Computed only for groups that contain uninfected images."
+  },
+  "pooled_image_level": {
+    "accuracy": 0.9281567489114659,
+    "recall_parasitized": 0.8940493468795355,
+    "precision_parasitized": 0.9595015576323987
+  },
+  "errors": 297,
+  "groups_with_most_errors": [
+    {
+      "patient_group_id": "P077",
+      "images": 482,
+      "errors": 114,
+      "share_of_errors": 0.3838383838383838
+    },
+    {
+      "patient_group_id": "P004",
+      "images": 687,
+      "errors": 37,
+      "share_of_errors": 0.12457912457912458
+    },
+    {
+      "patient_group_id": "P010",
+      "images": 104,
+      "errors": 23,
+      "share_of_errors": 0.07744107744107744
+    }
+  ],
+  "groups": [
+    {
+      "patient_group_id": "P004",
+      "images": 687,
+      "uninfected_images": 71,
+      "parasitized_images": 616,
+      "accuracy": 0.9461426491994177,
+      "parasitized_recall": 0.9675324675324676,
+      "uninfected_specificity": 0.7605633802816901,
+      "errors": 37
+    },
+    {
+      "patient_group_id": "P077",
+      "images": 482,
+      "uninfected_images": 68,
+      "parasitized_images": 414,
+      "accuracy": 0.7634854771784232,
+      "parasitized_recall": 0.7246376811594203,
+      "uninfected_specificity": 1.0,
+      "errors": 114
+    },
+    {
+      "patient_group_id": "P137",
+      "images": 315,
+      "uninfected_images": 68,
+      "parasitized_images": 247,
+      "accuracy": 0.9682539682539683,
+      "parasitized_recall": 0.9676113360323887,
+      "uninfected_specificity": 0.9705882352941176,
+      "errors": 10
+    },
+    {
+      "patient_group_id": "P021",
+      "images": 211,
+      "uninfected_images": 69,
+      "parasitized_images": 142,
+      "accuracy": 0.933649289099526,
+      "parasitized_recall": 0.9295774647887324,
+      "uninfected_specificity": 0.9420289855072463,
+      "errors": 14
+    },
+    {
+      "patient_group_id": "P006",
+      "images": 167,
+      "uninfected_images": 71,
+      "parasitized_images": 96,
+      "accuracy": 0.9820359281437125,
+      "parasitized_recall": 0.9895833333333334,
+      "uninfected_specificity": 0.971830985915493,
+      "errors": 3
+    },
+    {
+      "patient_group_id": "P105",
+      "images": 148,
+      "uninfected_images": 68,
+      "parasitized_images": 80,
+      "accuracy": 0.9797297297297297,
+      "parasitized_recall": 0.9625,
+      "uninfected_specificity": 1.0,
+      "errors": 3
+    },
+    {
+      "patient_group_id": "P008",
+      "images": 144,
+      "uninfected_images": 134,
+      "parasitized_images": 10,
+      "accuracy": 0.9861111111111112,
+      "parasitized_recall": 0.9,
+      "uninfected_specificity": 0.9925373134328358,
+      "errors": 2
+    },
+    {
+      "patient_group_id": "P068",
+      "images": 132,
+      "uninfected_images": 70,
+      "parasitized_images": 62,
+      "accuracy": 0.9848484848484849,
+      "parasitized_recall": 0.9838709677419355,
+      "uninfected_specificity": 0.9857142857142858,
+      "errors": 2
+    },
+    {
+      "patient_group_id": "P084",
+      "images": 131,
+      "uninfected_images": 68,
+      "parasitized_images": 63,
+      "accuracy": 0.9465648854961832,
+      "parasitized_recall": 0.9206349206349206,
+      "uninfected_specificity": 0.9705882352941176,
+      "errors": 7
+    },
+    {
+      "patient_group_id": "P028",
+      "images": 130,
+      "uninfected_images": 67,
+      "parasitized_images": 63,
+      "accuracy": 0.9692307692307692,
+      "parasitized_recall": 0.9682539682539683,
+      "uninfected_specificity": 0.9701492537313433,
+      "errors": 4
+    },
+    {
+      "patient_group_id": "P110",
+      "images": 121,
+      "uninfected_images": 67,
+      "parasitized_images": 54,
+      "accuracy": 1.0,
+      "parasitized_recall": 1.0,
+      "uninfected_specificity": 1.0,
+      "errors": 0
+    },
+    {
+      "patient_group_id": "P087",
+      "images": 120,
+      "uninfected_images": 69,
+      "parasitized_images": 51,
+      "accuracy": 0.9583333333333334,
+      "parasitized_recall": 0.9803921568627451,
+      "uninfected_specificity": 0.9420289855072463,
+      "errors": 5
+    },
+    {
+      "patient_group_id": "P010",
+      "images": 104,
+      "uninfected_images": 67,
+      "parasitized_images": 37,
+      "accuracy": 0.7788461538461539,
+      "parasitized_recall": 0.40540540540540543,
+      "uninfected_specificity": 0.9850746268656716,
+      "errors": 23
+    },
+    {
+      "patient_group_id": "P127",
+      "images": 101,
+      "uninfected_images": 68,
+      "parasitized_images": 33,
+      "accuracy": 0.9405940594059405,
+      "parasitized_recall": 0.8181818181818182,
+      "uninfected_specificity": 1.0,
+      "errors": 6
+    },
+    {
+      "patient_group_id": "P011",
+      "images": 100,
+      "uninfected_images": 67,
+      "parasitized_images": 33,
+      "accuracy": 0.78,
+      "parasitized_recall": 0.3939393939393939,
+      "uninfected_specificity": 0.9701492537313433,
+      "errors": 22
+    },
+    {
+      "patient_group_id": "P048",
+      "images": 95,
+      "uninfected_images": 70,
+      "parasitized_images": 25,
+      "accuracy": 0.9052631578947369,
+      "parasitized_recall": 0.96,
+      "uninfected_specificity": 0.8857142857142857,
+      "errors": 9
+    },
+    {
+      "patient_group_id": "P082",
+      "images": 84,
+      "uninfected_images": 77,
+      "parasitized_images": 7,
+      "accuracy": 0.9761904761904762,
+      "parasitized_recall": 0.8571428571428571,
+      "uninfected_specificity": 0.987012987012987,
+      "errors": 2
+    },
+    {
+      "patient_group_id": "P065",
+      "images": 82,
+      "uninfected_images": 72,
+      "parasitized_images": 10,
+      "accuracy": 0.9512195121951219,
+      "parasitized_recall": 0.8,
+      "uninfected_specificity": 0.9722222222222222,
+      "errors": 4
+    },
+    {
+      "patient_group_id": "P130",
+      "images": 82,
+      "uninfected_images": 72,
+      "parasitized_images": 10,
+      "accuracy": 0.9512195121951219,
+      "parasitized_recall": 1.0,
+      "uninfected_specificity": 0.9444444444444444,
+      "errors": 4
+    },
+    {
+      "patient_group_id": "P032",
+      "images": 79,
+      "uninfected_images": 70,
+      "parasitized_images": 9,
+      "accuracy": 0.9493670886075949,
+      "parasitized_recall": 0.8888888888888888,
+      "uninfected_specificity": 0.9571428571428572,
+      "errors": 4
+    },
+    {
+      "patient_group_id": "P126",
+      "images": 72,
+      "uninfected_images": 70,
+      "parasitized_images": 2,
+      "accuracy": 1.0,
+      "parasitized_recall": 1.0,
+      "uninfected_specificity": 1.0,
+      "errors": 0
+    },
+    {
+      "patient_group_id": "P014",
+      "images": 71,
+      "uninfected_images": 68,
+      "parasitized_images": 3,
+      "accuracy": 0.9577464788732394,
+      "parasitized_recall": 1.0,
+      "uninfected_specificity": 0.9558823529411765,
+      "errors": 3
+    },
+    {
+      "patient_group_id": "UKEY_C203ThinF",
+      "images": 69,
+      "uninfected_images": 69,
+      "parasitized_images": 0,
+      "accuracy": 0.9710144927536232,
+      "parasitized_recall": null,
+      "uninfected_specificity": 0.9710144927536232,
+      "errors": 2
+    },
+    {
+      "patient_group_id": "UKEY_C205ThinF",
+      "images": 69,
+      "uninfected_images": 69,
+      "parasitized_images": 0,
+      "accuracy": 0.9710144927536232,
+      "parasitized_recall": null,
+      "uninfected_specificity": 0.9710144927536232,
+      "errors": 2
+    },
+    {
+      "patient_group_id": "UKEY_C12NThinF",
+      "images": 68,
+      "uninfected_images": 68,
+      "parasitized_images": 0,
+      "accuracy": 0.9117647058823529,
+      "parasitized_recall": null,
+      "uninfected_specificity": 0.9117647058823529,
+      "errors": 6
+    },
+    {
+      "patient_group_id": "UKEY_C226ThinF",
+      "images": 68,
+      "uninfected_images": 68,
+      "parasitized_images": 0,
+      "accuracy": 0.9411764705882353,
+      "parasitized_recall": null,
+      "uninfected_specificity": 0.9411764705882353,
+      "errors": 4
+    },
+    {
+      "patient_group_id": "UKEY_C227ThinF",
+      "images": 68,
+      "uninfected_images": 68,
+      "parasitized_images": 0,
+      "accuracy": 0.9705882352941176,
+      "parasitized_recall": null,
+      "uninfected_specificity": 0.9705882352941176,
+      "errors": 2
+    },
+    {
+      "patient_group_id": "UKEY_C233ThinF",
+      "images": 68,
+      "uninfected_images": 68,
+      "parasitized_images": 0,
+      "accuracy": 0.9705882352941176,
+      "parasitized_recall": null,
+      "uninfected_specificity": 0.9705882352941176,
+      "errors": 2
+    },
+    {
+      "patient_group_id": "UKEY_C219ThinF",
+      "images": 66,
+      "uninfected_images": 66,
+      "parasitized_images": 0,
+      "accuracy": 0.9848484848484849,
+      "parasitized_recall": null,
+      "uninfected_specificity": 0.9848484848484849,
+      "errors": 1
+    }
+  ],
+  "cluster_bootstrap_95_percent_intervals": {
+    "method": "Percentile cluster bootstrap. Each replicate samples the test canonical patient groups with replacement, keeping every image of a sampled group, and recomputes the pooled image-level metric. Groups are the resampling units, so images from the same group are not treated as independent patients.",
+    "replicates": 2000,
+    "seed": 42,
+    "resampling_unit": "canonical patient group",
+    "groups": 29,
+    "replicates_skipped_for_missing_class_or_predictions": 0,
+    "interval": "2.5th and 97.5th percentiles",
+    "intervals": {
+      "accuracy": {
+        "lower_2_5_percent": 0.8837343383742912,
+        "upper_97_5_percent": 0.9608515576217167,
+        "replicates_used": 2000
+      },
+      "recall_parasitized": {
+        "lower_2_5_percent": 0.7962648771609446,
+        "upper_97_5_percent": 0.9607352206437503,
+        "replicates_used": 2000
+      },
+      "precision_parasitized": {
+        "lower_2_5_percent": 0.9164781271360218,
+        "upper_97_5_percent": 0.975059376975242,
+        "replicates_used": 2000
+      },
+      "f1_parasitized": {
+        "lower_2_5_percent": 0.8660733634092154,
+        "upper_97_5_percent": 0.9599191711640342,
+        "replicates_used": 2000
+      },
+      "specificity_uninfected": {
+        "lower_2_5_percent": 0.9430270607567651,
+        "upper_97_5_percent": 0.9768676031425855,
+        "replicates_used": 2000
+      }
+    },
+    "limitation": "The interval describes resampling variation among the groups in this one test split. It is not clinical validation, and it depends on the grouping assumptions, including the uncertainty about the uninfected-only mapping keys."
+  },
+  "limitations": [
+    "This is cell-level classification on one grouped test split. It is not patient-level diagnosis or clinical validation.",
+    "Group metrics with few images of a class are unstable. Support counts are listed with each group.",
+    "Group parasitized recall is not applicable to groups without parasitized images. Group uninfected specificity is not applicable to groups without uninfected images.",
+    "The 50 uninfected-only mapping keys have no patient token and are grouped by their full mapping keys. The mapping files do not independently prove that those keys are separate people.",
+    "Test images are concentrated within a few groups, so pooled image-level results can be influenced by those groups.",
+    "The group-level report is descriptive and is not used to change the selected model or threshold."
+  ],
+  "used_to_change_model_or_threshold": false
+}
