@@ -1,0 +1,16 @@
+**/__pycache__
+**/*.pyc
+.git
+.venv
+data
+outputs
+notebooks
+tests
+frontend/node_modules
+frontend/dist
+.env
+
+.venv-app
+.runtime-py312
+.local_keras
+

@@ -1,0 +1,123 @@
+{
+  "model_name": "custom_cnn",
+  "model_version": "phase6-final-1",
+  "architecture": "Custom CNN: input 224 x 224 x 3; Rescaling by 1/255; four blocks of Conv2D (32, 64, 128, 128 filters, 3 x 3, same padding, no bias), BatchNormalization, ReLU, and 2 x 2 max pooling; global average pooling; dropout 0.4; dense layer with 64 ReLU units; dropout 0.3; one sigmoid output.",
+  "architecture_source": "Phase 4 custom CNN baseline trained with baseline augmentation",
+  "model_file": "model/final_model.keras",
+  "format": "Keras v3 .keras archive",
+  "source_checkpoint": "outputs/checkpoints/custom_cnn/best.keras",
+  "source_checkpoint_sha256": "4c9f57034d5258d96676178747eb9aed89296e3954d49d1b0f27ed71d4c7bec4",
+  "source_checkpoint_size_bytes": 3092364,
+  "final_model_sha256": "c0ae924827e430a16b5ae24151765e7f5d5e641871e00d4b0d49770130ba4c9e",
+  "final_model_size_bytes": 1081161,
+  "optimizer_state_included": false,
+  "weights_identical_to_source_checkpoint": true,
+  "custom_loading_requirements": "None. The model uses standard Keras layers and loads with tf.keras.models.load_model without custom objects. Load it with compile=False for inference; the file does not contain optimizer state.",
+  "input_dimensions": [
+    224,
+    224,
+    3
+  ],
+  "input_color": "RGB",
+  "expected_input_pixel_range": "0 to 255, float32",
+  "resizing": {
+    "size": [
+      224,
+      224
+    ],
+    "interpolation": "bilinear",
+    "implementation": "tensorflow.image.resize",
+    "antialias": false,
+    "aspect_ratio": "Non-square images are resized to a square, which changes their aspect ratio."
+  },
+  "embedded_preprocessing": "The layer scale_to_0_1 applies Rescaling(1/255) once, mapping pixel values from 0-255 to 0-1. Do not divide the input by 255 before passing it to the model.",
+  "preprocessing_contract": {
+    "decode": "Decode the PNG as RGB with 3 channels.",
+    "resize": "Resize to 224 x 224 with bilinear interpolation, TensorFlow tf.image.resize, antialias=False.",
+    "aspect_ratio": "Resizing a non-square image to a square changes its aspect ratio, as during training and validation.",
+    "input_to_model": "Float32 RGB tensor shaped (batch, 224, 224, 3), pixel values from 0 to 255.",
+    "embedded_preprocessing": "The first model layer, scale_to_0_1, is Rescaling(1/255) and divides the input by 255 once, giving values from 0 to 1.",
+    "external_scaling": "Do not divide by 255 before calling the model. The model performs that division itself.",
+    "augmentation": "No random augmentation during validation, test, or inference.",
+    "inference_mode": "Call the model with predict or with training=False, so dropout is inactive and batch normalization uses its stored statistics.",
+    "output": "One sigmoid score from 0 to 1. Higher scores indicate stronger model evidence for the parasitized class.",
+    "decision_rule": "score >= 0.35 means Parasitized (1). score < 0.35 means Uninfected (0).",
+    "score_interpretation": "The score is the model's sigmoid output. It is not a clinically calibrated probability."
+  },
+  "augmentation_during_inference": false,
+  "output": "One sigmoid score named parasitized_probability, between 0 and 1.",
+  "score_interpretation": "The score is the model output used for the decision. It is not a clinically calibrated probability.",
+  "class_mapping": {
+    "0": "Uninfected",
+    "1": "Parasitized"
+  },
+  "threshold": 0.35,
+  "decision_rule": "score >= 0.35: Parasitized (1). score < 0.35: Uninfected (0).",
+  "framework_versions": {
+    "python": "3.12.3",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "environment": "/home/elzok/.venvs/malaria-prediction-tf"
+  },
+  "selection_date_utc": "2026-12-21T16:56:04.634994+00:00",
+  "test_evaluation_date_utc": "2026-12-21T16:56:20.048912+00:00",
+  "split_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "validation_results": {
+    "split": "validation",
+    "note": "Validation results were used for checkpoint selection and threshold selection. They are separate from the final test results.",
+    "threshold": 0.35,
+    "accuracy": 0.9620222544750847,
+    "precision_parasitized": 0.9569377990430622,
+    "recall_parasitized": 0.9675858732462506,
+    "f1_parasitized": 0.9622323791195573,
+    "roc_auc": 0.9907381856337137,
+    "images": 4134
+  },
+  "test_results": {
+    "split": "test",
+    "note": "Final evaluation of the fixed model and threshold, performed once after the selection record was written.",
+    "threshold": 0.35,
+    "accuracy": 0.9281567489114659,
+    "precision_parasitized": 0.9595015576323987,
+    "recall_parasitized": 0.8940493468795355,
+    "f1_parasitized": 0.9256198347107437,
+    "roc_auc": 0.9683556821328271,
+    "confusion_matrix": {
+      "labels": [
+        "Uninfected (0)",
+        "Parasitized (1)"
+      ],
+      "rows": "actual class",
+      "columns": "predicted class",
+      "matrix": [
+        [
+          1989,
+          78
+        ],
+        [
+          219,
+          1848
+        ]
+      ],
+      "true_negatives": 1989,
+      "false_positives": 78,
+      "false_negatives": 219,
+      "true_positives": 1848,
+      "true_uninfected_predicted_uninfected": 1989,
+      "true_uninfected_predicted_parasitized": 78,
+      "true_parasitized_predicted_uninfected": 219,
+      "true_parasitized_predicted_parasitized": 1848
+    },
+    "images": 4134,
+    "canonical_patient_groups": 29
+  },
+  "reload_checks": "outputs/experiments/phase6/final_model_reload_checks.json",
+  "input_validation_limitation": "The model classifies the image it receives. It does not determine whether an arbitrary uploaded image is a valid microscopic blood-cell image. Checking file format and dimensions is separate from checking that the image content is a blood cell.",
+  "intended_use": "Educational and research demonstration of cell-level image classification.",
+  "limitation": "This model is for educational and research use. It is not a medical diagnostic tool, and it has not been clinically validated. It classifies individual cell images from the NLM malaria dataset and does not provide a patient-level diagnosis."
+}

@@ -1,0 +1,82 @@
+# Raw dataset
+# The extracted images stay on the local machine and must not be committed.
+# This rule also covers the hidden Thumbs.db files inside the class folders.
+data/raw/
+
+# Dataset archives and other ZIP archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node.js and frontend build output
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Large temporary checkpoints and training caches
+outputs/checkpoints/
+outputs/cache/
+outputs/tmp/
+checkpoints/
+logs/
+tensorboard/
+**/tensorboard/
+*.ckpt
+*.ckpt.*
+*.h5.tmp
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# Operating-system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Final model
+# The selected final model under model/ is intentionally NOT ignored.
+# Deployment needs that model file. See docs/DEPLOYMENT.md for how the
+# Docker image and GitHub repository are expected to obtain it.
+# If the saved model later exceeds GitHub's file-size limit, decide then
+# whether to use Git LFS or a release artifact. Do not ignore it by default.
+
+# Local application environment and private per-image predictions
+.venv-app/
+.local_keras/
+outputs/experiments/phase6/test_predictions.csv
+outputs/experiments/phase5/group_analysis/*_validation_predictions.csv
+.runtime-py312/

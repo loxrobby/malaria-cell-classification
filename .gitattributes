@@ -1,0 +1,4 @@
+# Reproducible manifests and experiment records are verified using byte-level hashes.
+*.csv -text
+*.json -text
+*.ipynb -text
