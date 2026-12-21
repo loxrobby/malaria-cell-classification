@@ -1,0 +1,24 @@
+{
+  "png_counts": {
+    "Uninfected": 13779,
+    "Parasitized": 13779
+  },
+  "total_png": 27558,
+  "unexpected_files": [
+    {
+      "relative_path": "data/raw/cell_images/Uninfected/Thumbs.db",
+      "size_bytes": 9539584,
+      "reason": "Not a PNG file; reported and excluded from image processing."
+    },
+    {
+      "relative_path": "data/raw/cell_images/Parasitized/Thumbs.db",
+      "size_bytes": 9425408,
+      "reason": "Not a PNG file; reported and excluded from image processing."
+    }
+  ],
+  "unexpected_directories": [],
+  "unreadable_images": [],
+  "color_modes": {
+    "RGB": 27558
+  }
+}

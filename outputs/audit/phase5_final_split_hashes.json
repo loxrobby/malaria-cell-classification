@@ -1,0 +1,36 @@
+{
+  "phase": 5,
+  "checked_after": "Phase 5 experiments, notebook execution, and unit tests",
+  "expected_phase4_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "final_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "matches_phase4": true,
+  "independent_verification_passed": true,
+  "leakage_checks_passed": true,
+  "mapping_coverage_passed": true,
+  "phase4_baseline_checkpoint_sha256": {
+    "outputs/checkpoints/custom_cnn/best.keras": "4c9f57034d5258d96676178747eb9aed89296e3954d49d1b0f27ed71d4c7bec4",
+    "outputs/checkpoints/mobilenetv2/best.keras": "2e9f6fde767d2201b803b5538aa625f1f7747d1bc1160c6ebcc06b9e3a705b6c",
+    "outputs/checkpoints/resnet50/best.keras": "8fc21759ee75f3be5db691499b74f9a2adea8f3e0f3b9f076ec91b2e145431ad"
+  },
+  "unit_tests": {
+    "final_run": "36 tests passed",
+    "log": "outputs/tmp/phase5_tests_final.log",
+    "earlier_run": "36 tests ran, with 1 error in test_incorrect_preprocessing_changes_scores_beyond_tolerance caused by GPU out-of-memory when 128 images were processed together",
+    "earlier_log": "outputs/tmp/phase5_tests.log"
+  },
+  "notebook_execution": {
+    "cells": 78,
+    "errors": 0,
+    "unexecuted_code_cells": 0,
+    "log": "outputs/tmp/phase5_notebook_execution.log"
+  },
+  "test_set_model_evaluation": false
+}

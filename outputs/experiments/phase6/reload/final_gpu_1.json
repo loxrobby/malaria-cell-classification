@@ -1,0 +1,146 @@
+{
+  "model": "model/final_model.keras",
+  "model_sha256": "c0ae924827e430a16b5ae24151765e7f5d5e641871e00d4b0d49770130ba4c9e",
+  "device_request": "gpu",
+  "scores_file": "outputs/experiments/phase6/reload/final_gpu_1.npy",
+  "validation_images": 4134,
+  "validation_metrics_at_0_35": {
+    "threshold": 0.35,
+    "decision_rule": "score >= 0.35 is predicted Parasitized (1)",
+    "accuracy": 0.9620222544750847,
+    "precision_parasitized": 0.9569377990430622,
+    "recall_parasitized": 0.9675858732462506,
+    "f1_parasitized": 0.9622323791195573,
+    "roc_auc": 0.9907381856337137,
+    "confusion_matrix": {
+      "labels": [
+        "Uninfected (0)",
+        "Parasitized (1)"
+      ],
+      "rows": "actual class",
+      "columns": "predicted class",
+      "matrix": [
+        [
+          1977,
+          90
+        ],
+        [
+          67,
+          2000
+        ]
+      ],
+      "true_negatives": 1977,
+      "false_positives": 90,
+      "false_negatives": 67,
+      "true_positives": 2000,
+      "true_uninfected_predicted_uninfected": 1977,
+      "true_uninfected_predicted_parasitized": 90,
+      "true_parasitized_predicted_uninfected": 67,
+      "true_parasitized_predicted_parasitized": 2000
+    },
+    "samples": 4134
+  },
+  "repeated_inference_maximum_difference": 0.0,
+  "structure": {
+    "model_name": "custom_cnn",
+    "input_shape": [
+      null,
+      224,
+      224,
+      3
+    ],
+    "output_shape": [
+      null,
+      1
+    ],
+    "input_layer_name": "image_rgb_0_255",
+    "layer_names": [
+      "image_rgb_0_255",
+      "scale_to_0_1",
+      "conv1",
+      "batch_norm1",
+      "relu1",
+      "max_pool1",
+      "conv2",
+      "batch_norm2",
+      "relu2",
+      "max_pool2",
+      "conv3",
+      "batch_norm3",
+      "relu3",
+      "max_pool3",
+      "conv4",
+      "batch_norm4",
+      "relu4",
+      "max_pool4",
+      "global_average_pool",
+      "dropout_1",
+      "dense_64",
+      "dropout_2",
+      "parasitized_probability"
+    ],
+    "layer_classes": [
+      "InputLayer",
+      "Rescaling",
+      "Conv2D",
+      "BatchNormalization",
+      "Activation",
+      "MaxPooling2D",
+      "Conv2D",
+      "BatchNormalization",
+      "Activation",
+      "MaxPooling2D",
+      "Conv2D",
+      "BatchNormalization",
+      "Activation",
+      "MaxPooling2D",
+      "Conv2D",
+      "BatchNormalization",
+      "Activation",
+      "MaxPooling2D",
+      "GlobalAveragePooling2D",
+      "Dropout",
+      "Dense",
+      "Dropout",
+      "Dense"
+    ],
+    "preprocessing_layers": [
+      "scale_to_0_1"
+    ],
+    "scaling_factor": 0.00392156862745098,
+    "scaling_offset": 0.0,
+    "random_augmentation_layers": [],
+    "dropout_layers": [
+      "dropout_1",
+      "dropout_2"
+    ],
+    "output_layer_name": "parasitized_probability",
+    "output_activation": "sigmoid",
+    "optimizer_present_after_load": false,
+    "total_parameters": 250209
+  },
+  "compiled": false,
+  "environment": {
+    "device_request": "gpu",
+    "python": "3.12.3",
+    "executable": "/home/elzok/.venvs/malaria-prediction-tf/bin/python",
+    "platform": "Linux-6.6.87.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "visible_gpu_devices": [
+      "/physical_device:GPU:0"
+    ],
+    "gpu_names": [
+      "NVIDIA GeForce RTX 3060"
+    ],
+    "logical_devices": [
+      "/device:CPU:0",
+      "/device:GPU:0"
+    ],
+    "inference_device": "GPU",
+    "cuda_visible_devices": null
+  },
+  "process_id": 428476,
+  "checked_utc": "2026-12-21T16:59:27.111861+00:00"
+}

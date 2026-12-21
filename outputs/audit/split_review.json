@@ -1,0 +1,783 @@
+{
+  "saved_splits_changed_by_review": false,
+  "coverage_and_integrity": {
+    "disk_png_files": 27558,
+    "manifest_rows": 27558,
+    "manifest_unique_paths": 27558,
+    "split_rows": {
+      "train": 19290,
+      "validation": 4134,
+      "test": 4134
+    },
+    "assigned_rows": 27558,
+    "assigned_distinct_paths": 27558,
+    "disk_paths_appearing_exactly_once": 27558,
+    "paths_occurring_more_than_once": 0,
+    "paths_in_more_than_one_split": 0,
+    "disk_paths_absent_from_splits": 0,
+    "split_paths_absent_from_disk": 0,
+    "manifest_paths_absent_from_splits": 0,
+    "split_paths_absent_from_manifest": 0,
+    "official_mapping_references": 27558,
+    "mapping_paths_with_multiple_entries": 0,
+    "split_rows_differing_from_manifest": 0,
+    "split_rows_whose_size_or_sha256_differs_from_disk": 0,
+    "mapping_key_mismatches_against_official_mapping": 0,
+    "canonical_group_mismatches": 0,
+    "label_mismatches": 0,
+    "repeated_file_byte_hashes": 0,
+    "distinct_file_byte_hashes": 27558,
+    "canonical_groups": 200,
+    "groups_in_more_than_one_split": 0,
+    "groups_whose_labels_are_in_different_splits": 0,
+    "mapping_keys": 201,
+    "mapping_keys_in_more_than_one_split": 0,
+    "source_images": 1408,
+    "source_images_in_more_than_one_split": 0,
+    "source_images_in_more_than_one_group": 0,
+    "pairwise_overlap": {
+      "patient_group_id": {
+        "train & validation": 0,
+        "train & test": 0,
+        "validation & test": 0
+      },
+      "mapping_key": {
+        "train & validation": 0,
+        "train & test": 0,
+        "validation & test": 0
+      },
+      "source_image_id": {
+        "train & validation": 0,
+        "train & test": 0,
+        "validation & test": 0
+      }
+    },
+    "non_png_files_in_raw_class_folders": [
+      "data/raw/cell_images/Uninfected/Thumbs.db",
+      "data/raw/cell_images/Parasitized/Thumbs.db"
+    ],
+    "split_file_sha256": {
+      "train": "f93805f945d248ce3ec396cfd67f3d51adf24b6a5c6db625a08c7ce6c216b443",
+      "validation": "20923c68e95eab780ba78dce91f680db50dd01aceb0b2ab1eb188f5c64bcab48",
+      "test": "018d8691a627b9bac8e18c3cb0806ea76bb4fdd10cba943d9df3622272eb7f0c"
+    }
+  },
+  "integrity_failures": [],
+  "integrity_passed": true,
+  "p8_microscope_keys": {
+    "C47P8thinOriginalOlympusCX21": {
+      "images": 67,
+      "groups": [
+        "P008"
+      ],
+      "splits": [
+        "train"
+      ],
+      "class_counts": {
+        "Parasitized": 2,
+        "Uninfected": 65
+      }
+    },
+    "C47P8thin_Original_Motic": {
+      "images": 77,
+      "groups": [
+        "P008"
+      ],
+      "splits": [
+        "train"
+      ],
+      "class_counts": {
+        "Parasitized": 8,
+        "Uninfected": 69
+      }
+    }
+  },
+  "composition": {
+    "train": {
+      "images": 19290,
+      "fraction": 0.699978227737862,
+      "uninfected": 9645,
+      "parasitized": 9645,
+      "groups": 140,
+      "mapping_keys": 141,
+      "both_class_groups": 123,
+      "uninfected_only_groups": 17,
+      "uninfected_only_share_of_groups": 0.12142857142857143,
+      "images_from_uninfected_only_groups": 1154,
+      "share_of_uninfected_images_from_uninfected_only_groups": 0.11964748574390877,
+      "parasitized_only_groups": 0
+    },
+    "validation": {
+      "images": 4134,
+      "fraction": 0.15001088613106903,
+      "uninfected": 2067,
+      "parasitized": 2067,
+      "groups": 30,
+      "mapping_keys": 30,
+      "both_class_groups": 14,
+      "uninfected_only_groups": 16,
+      "uninfected_only_share_of_groups": 0.5333333333333333,
+      "images_from_uninfected_only_groups": 1102,
+      "share_of_uninfected_images_from_uninfected_only_groups": 0.5331398161586841,
+      "parasitized_only_groups": 0
+    },
+    "test": {
+      "images": 4134,
+      "fraction": 0.15001088613106903,
+      "uninfected": 2067,
+      "parasitized": 2067,
+      "groups": 30,
+      "mapping_keys": 30,
+      "both_class_groups": 13,
+      "uninfected_only_groups": 17,
+      "uninfected_only_share_of_groups": 0.5666666666666667,
+      "images_from_uninfected_only_groups": 1159,
+      "share_of_uninfected_images_from_uninfected_only_groups": 0.5607160135462023,
+      "parasitized_only_groups": 0
+    }
+  },
+  "group_size_distribution": {
+    "train": {
+      "all_groups": {
+        "count": 140,
+        "min": 65,
+        "p25": 75.75,
+        "median": 90.5,
+        "p75": 131.25,
+        "max": 639,
+        "mean": 137.79,
+        "sum": 19290
+      },
+      "both_class_groups_total": {
+        "count": 123,
+        "min": 68,
+        "p25": 81.0,
+        "median": 97.0,
+        "p75": 143.0,
+        "max": 639,
+        "mean": 147.45,
+        "sum": 18136
+      },
+      "both_class_groups_uninfected": {
+        "count": 123,
+        "min": 63,
+        "p25": 67.0,
+        "median": 68.0,
+        "p75": 70.0,
+        "max": 134,
+        "mean": 69.03,
+        "sum": 8491
+      },
+      "both_class_groups_parasitized": {
+        "count": 123,
+        "min": 1,
+        "p25": 12.0,
+        "median": 28.0,
+        "p75": 73.0,
+        "max": 574,
+        "mean": 78.41,
+        "sum": 9645
+      },
+      "uninfected_only_groups": {
+        "count": 17,
+        "min": 65,
+        "p25": 67.0,
+        "median": 68.0,
+        "p75": 69.0,
+        "max": 70,
+        "mean": 67.88,
+        "sum": 1154
+      }
+    },
+    "validation": {
+      "all_groups": {
+        "count": 30,
+        "min": 65,
+        "p25": 69.0,
+        "median": 71.0,
+        "p75": 143.25,
+        "max": 702,
+        "mean": 137.8,
+        "sum": 4134
+      },
+      "both_class_groups_total": {
+        "count": 14,
+        "min": 72,
+        "p25": 86.5,
+        "median": 161.0,
+        "p75": 211.0,
+        "max": 702,
+        "mean": 216.57,
+        "sum": 3032
+      },
+      "both_class_groups_uninfected": {
+        "count": 14,
+        "min": 66,
+        "p25": 68.25,
+        "median": 69.0,
+        "p75": 69.75,
+        "max": 71,
+        "mean": 68.93,
+        "sum": 965
+      },
+      "both_class_groups_parasitized": {
+        "count": 14,
+        "min": 2,
+        "p25": 18.0,
+        "median": 92.5,
+        "p75": 142.0,
+        "max": 633,
+        "mean": 147.64,
+        "sum": 2067
+      },
+      "uninfected_only_groups": {
+        "count": 16,
+        "min": 65,
+        "p25": 68.0,
+        "median": 69.0,
+        "p75": 70.0,
+        "max": 71,
+        "mean": 68.88,
+        "sum": 1102
+      }
+    },
+    "test": {
+      "all_groups": {
+        "count": 30,
+        "min": 65,
+        "p25": 68.0,
+        "median": 69.5,
+        "p75": 105.75,
+        "max": 687,
+        "mean": 137.8,
+        "sum": 4134
+      },
+      "both_class_groups_total": {
+        "count": 13,
+        "min": 75,
+        "p25": 99.0,
+        "median": 140.0,
+        "p75": 305.0,
+        "max": 687,
+        "mean": 228.85,
+        "sum": 2975
+      },
+      "both_class_groups_uninfected": {
+        "count": 13,
+        "min": 66,
+        "p25": 68.0,
+        "median": 69.0,
+        "p75": 71.0,
+        "max": 77,
+        "mean": 69.85,
+        "sum": 908
+      },
+      "both_class_groups_parasitized": {
+        "count": 13,
+        "min": 4,
+        "p25": 25.0,
+        "median": 73.0,
+        "p75": 229.0,
+        "max": 616,
+        "mean": 159.0,
+        "sum": 2067
+      },
+      "uninfected_only_groups": {
+        "count": 17,
+        "min": 65,
+        "p25": 68.0,
+        "median": 68.0,
+        "p75": 69.0,
+        "max": 70,
+        "mean": 68.18,
+        "sum": 1159
+      }
+    }
+  },
+  "parasitized_concentration": {
+    "train": {
+      "groups_with_parasitized_images": 123,
+      "largest_parasitized_group": "P093",
+      "largest_parasitized_group_images": 574,
+      "largest_parasitized_group_share": 0.05951270088128564,
+      "top_3_groups_parasitized_images": 1684,
+      "top_3_groups_parasitized_share": 0.17459823742871955,
+      "largest_group_sizes": [
+        639,
+        632,
+        614,
+        568,
+        547
+      ]
+    },
+    "validation": {
+      "groups_with_parasitized_images": 14,
+      "largest_parasitized_group": "P029",
+      "largest_parasitized_group_images": 633,
+      "largest_parasitized_group_share": 0.3062409288824383,
+      "top_3_groups_parasitized_images": 1370,
+      "top_3_groups_parasitized_share": 0.6627963231736816,
+      "largest_group_sizes": [
+        702,
+        482,
+        391,
+        211,
+        211
+      ]
+    },
+    "test": {
+      "groups_with_parasitized_images": 13,
+      "largest_parasitized_group": "P004",
+      "largest_parasitized_group_images": 616,
+      "largest_parasitized_group_share": 0.2980164489598452,
+      "top_3_groups_parasitized_images": 1391,
+      "top_3_groups_parasitized_share": 0.6729559748427673,
+      "largest_group_sizes": [
+        687,
+        575,
+        334,
+        305,
+        206
+      ]
+    }
+  },
+  "algorithm": {
+    "seed": 42,
+    "reproduction": {
+      "train": {
+        "same_complete_rows_and_order": true,
+        "saved_rows": 19290,
+        "regenerated_rows": 19290
+      },
+      "validation": {
+        "same_complete_rows_and_order": true,
+        "saved_rows": 4134,
+        "regenerated_rows": 4134
+      },
+      "test": {
+        "same_complete_rows_and_order": true,
+        "saved_rows": 4134,
+        "regenerated_rows": 4134
+      }
+    },
+    "instrumented_assignment_matches_saved": true,
+    "instrumented_assignment_matches_project_function": true,
+    "duplicate_relationships_joining_patient_groups": [],
+    "split_units": 200,
+    "strata": [
+      {
+        "stratum": "both_classes",
+        "shuffle_seed": 1042,
+        "groups": 150
+      },
+      {
+        "stratum": "uninfected_only",
+        "shuffle_seed": 2042,
+        "groups": 50
+      }
+    ],
+    "candidate_counts": {
+      "greedy_placements": 200,
+      "greedy_candidate_evaluations": 600,
+      "greedy_ties_resolved_by_split_order": 1,
+      "local_search_passes": 2,
+      "move_evaluations": 825,
+      "accepted_moves": 48,
+      "swap_evaluations": 18439,
+      "accepted_swaps": 35
+    },
+    "objective_evaluations": 19864,
+    "objective_after_greedy": 0.1343862865873959,
+    "objective_after_local_search": 2.133141293727094e-09,
+    "groups_changed_by_local_search": 65,
+    "greedy_composition": {
+      "train": {
+        "images": 22669,
+        "uninfected": 9300,
+        "parasitized": 13369,
+        "groups": 134,
+        "both_class_groups": 116,
+        "uninfected_only_groups": 18
+      },
+      "validation": {
+        "images": 2451,
+        "uninfected": 2232,
+        "parasitized": 219,
+        "groups": 33,
+        "both_class_groups": 17,
+        "uninfected_only_groups": 16
+      },
+      "test": {
+        "images": 2438,
+        "uninfected": 2247,
+        "parasitized": 191,
+        "groups": 33,
+        "both_class_groups": 17,
+        "uninfected_only_groups": 16
+      }
+    },
+    "final_composition": {
+      "train": {
+        "images": 19290,
+        "uninfected": 9645,
+        "parasitized": 9645,
+        "groups": 140,
+        "both_class_groups": 123,
+        "uninfected_only_groups": 17
+      },
+      "validation": {
+        "images": 4134,
+        "uninfected": 2067,
+        "parasitized": 2067,
+        "groups": 30,
+        "both_class_groups": 14,
+        "uninfected_only_groups": 16
+      },
+      "test": {
+        "images": 4134,
+        "uninfected": 2067,
+        "parasitized": 2067,
+        "groups": 30,
+        "both_class_groups": 13,
+        "uninfected_only_groups": 17
+      }
+    },
+    "objective_terms": [
+      "total images",
+      "uninfected images",
+      "parasitized images",
+      "number of groups"
+    ],
+    "uses_class_labels": true,
+    "uses_image_pixels": false,
+    "uses_model_performance": false
+  },
+  "seed_diagnostics_review_only": {
+    "purpose": "Generated during the phase 3 review to see whether the uneven uninfected-only allocation depends on seed 42. These assignments were not used to select or replace the saved split, and no model performance was calculated.",
+    "results": [
+      {
+        "seed": 0,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 17,
+          "validation": 19,
+          "test": 14
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 1,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 18,
+          "validation": 16,
+          "test": 16
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 2,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 13,
+          "test": 18
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 3,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 16,
+          "test": 15
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 4,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 16,
+          "test": 15
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4135,
+          "test": 4133
+        }
+      },
+      {
+        "seed": 5,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 15,
+          "test": 16
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 6,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 18,
+          "validation": 18,
+          "test": 14
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 7,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 18,
+          "validation": 17,
+          "test": 15
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 8,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 16,
+          "test": 15
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 9,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 20,
+          "validation": 14,
+          "test": 16
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 10,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 21,
+          "validation": 15,
+          "test": 14
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 11,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 20,
+          "validation": 12,
+          "test": 18
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 12,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 21,
+          "validation": 14,
+          "test": 15
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 13,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 21,
+          "test": 10
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 14,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 15,
+          "test": 16
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 15,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 18,
+          "validation": 12,
+          "test": 20
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4133,
+          "test": 4135
+        }
+      },
+      {
+        "seed": 16,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 16,
+          "test": 15
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 17,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 19,
+          "validation": 16,
+          "test": 15
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 18,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 21,
+          "validation": 15,
+          "test": 14
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      },
+      {
+        "seed": 19,
+        "matches_saved_membership": false,
+        "uninfected_only_groups": {
+          "train": 21,
+          "validation": 14,
+          "test": 15
+        },
+        "images": {
+          "train": 19290,
+          "validation": 4134,
+          "test": 4134
+        }
+      }
+    ]
+  },
+  "proposed_alternative_not_applied": {
+    "status": "proposal only; saved split files were not replaced",
+    "seed": 42,
+    "stratum_group_quotas": {
+      "both_classes": {
+        "train": 105,
+        "validation": 23,
+        "test": 22
+      },
+      "uninfected_only": {
+        "train": 35,
+        "validation": 8,
+        "test": 7
+      }
+    },
+    "composition": {
+      "train": {
+        "images": 19290,
+        "uninfected": 9645,
+        "parasitized": 9645,
+        "groups": 140,
+        "both_class_groups": 105,
+        "uninfected_only_groups": 35
+      },
+      "validation": {
+        "images": 4134,
+        "uninfected": 2067,
+        "parasitized": 2067,
+        "groups": 31,
+        "both_class_groups": 23,
+        "uninfected_only_groups": 8
+      },
+      "test": {
+        "images": 4134,
+        "uninfected": 2067,
+        "parasitized": 2067,
+        "groups": 29,
+        "both_class_groups": 22,
+        "uninfected_only_groups": 7
+      }
+    },
+    "groups_assigned_differently_from_saved_split": 98
+  }
+}

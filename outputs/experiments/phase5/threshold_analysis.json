@@ -1,0 +1,631 @@
+{
+  "evaluation_split": "validation",
+  "test_split_used": false,
+  "thresholds": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "default_comparison_threshold": 0.5,
+  "selection_rule": "Keep 0.5 as the proposed threshold unless another threshold in the listed range has higher parasitized recall than the same model at 0.5 and validation F1 at least as high as that model at 0.5. If more than one threshold meets both conditions, choose the one with the highest validation F1. If F1 is tied, choose the threshold closest to 0.5.",
+  "limitation": "Choosing a threshold from validation results can overfit the validation set.",
+  "models": {
+    "custom_cnn": {
+      "label": "Custom CNN baseline",
+      "metrics_by_threshold": [
+        {
+          "model": "custom_cnn",
+          "threshold": 0.3,
+          "accuracy": 0.9617803580067731,
+          "precision_parasitized": 0.9534441805225653,
+          "recall_parasitized": 0.9709724238026125,
+          "f1_parasitized": 0.9621284755512943,
+          "false_positives": 98,
+          "false_negatives": 60
+        },
+        {
+          "model": "custom_cnn",
+          "threshold": 0.35,
+          "accuracy": 0.9620222544750847,
+          "precision_parasitized": 0.9569377990430622,
+          "recall_parasitized": 0.9675858732462506,
+          "f1_parasitized": 0.9622323791195573,
+          "false_positives": 90,
+          "false_negatives": 67
+        },
+        {
+          "model": "custom_cnn",
+          "threshold": 0.4,
+          "accuracy": 0.9612965650701499,
+          "precision_parasitized": 0.9590755897929706,
+          "recall_parasitized": 0.9637155297532656,
+          "f1_parasitized": 0.9613899613899614,
+          "false_positives": 85,
+          "false_negatives": 75
+        },
+        {
+          "model": "custom_cnn",
+          "threshold": 0.45,
+          "accuracy": 0.9620222544750847,
+          "precision_parasitized": 0.9635922330097088,
+          "recall_parasitized": 0.9603289791969037,
+          "f1_parasitized": 0.9619578386236977,
+          "false_positives": 75,
+          "false_negatives": 82
+        },
+        {
+          "model": "custom_cnn",
+          "threshold": 0.5,
+          "accuracy": 0.9598451862602806,
+          "precision_parasitized": 0.9652471855115027,
+          "recall_parasitized": 0.9540396710208031,
+          "f1_parasitized": 0.9596107055961071,
+          "false_positives": 71,
+          "false_negatives": 95
+        },
+        {
+          "model": "custom_cnn",
+          "threshold": 0.55,
+          "accuracy": 0.9583938074504113,
+          "precision_parasitized": 0.9669788072942336,
+          "recall_parasitized": 0.9492017416545718,
+          "f1_parasitized": 0.9580078125000001,
+          "false_positives": 67,
+          "false_negatives": 105
+        },
+        {
+          "model": "custom_cnn",
+          "threshold": 0.6,
+          "accuracy": 0.9579100145137881,
+          "precision_parasitized": 0.969261279127417,
+          "recall_parasitized": 0.94581519109821,
+          "f1_parasitized": 0.9573947110675809,
+          "false_positives": 62,
+          "false_negatives": 112
+        },
+        {
+          "model": "custom_cnn",
+          "threshold": 0.65,
+          "accuracy": 0.9559748427672956,
+          "precision_parasitized": 0.9724310776942355,
+          "recall_parasitized": 0.9385582970488631,
+          "f1_parasitized": 0.9551944854751353,
+          "false_positives": 55,
+          "false_negatives": 127
+        },
+        {
+          "model": "custom_cnn",
+          "threshold": 0.7,
+          "accuracy": 0.9533139816158684,
+          "precision_parasitized": 0.9741902834008097,
+          "recall_parasitized": 0.9313014029995162,
+          "f1_parasitized": 0.9522631709126886,
+          "false_positives": 51,
+          "false_negatives": 142
+        }
+      ],
+      "proposed_threshold": 0.35,
+      "eligible_alternative_thresholds": [
+        0.3,
+        0.35,
+        0.4,
+        0.45
+      ]
+    },
+    "mobilenetv2": {
+      "label": "MobileNetV2 frozen baseline",
+      "metrics_by_threshold": [
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.3,
+          "accuracy": 0.9412191582002902,
+          "precision_parasitized": 0.9305949008498584,
+          "recall_parasitized": 0.95355587808418,
+          "f1_parasitized": 0.9419354838709678,
+          "false_positives": 147,
+          "false_negatives": 96
+        },
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.35,
+          "accuracy": 0.9453313981615868,
+          "precision_parasitized": 0.9423354156655455,
+          "recall_parasitized": 0.9487179487179487,
+          "f1_parasitized": 0.9455159112825458,
+          "false_positives": 120,
+          "false_negatives": 106
+        },
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.4,
+          "accuracy": 0.9453313981615868,
+          "precision_parasitized": 0.948368241597662,
+          "recall_parasitized": 0.941944847605225,
+          "f1_parasitized": 0.9451456310679612,
+          "false_positives": 106,
+          "false_negatives": 120
+        },
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.45,
+          "accuracy": 0.9453313981615868,
+          "precision_parasitized": 0.9559187716691432,
+          "recall_parasitized": 0.9337203676826318,
+          "f1_parasitized": 0.9446891825746452,
+          "false_positives": 89,
+          "false_negatives": 137
+        },
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.5,
+          "accuracy": 0.9446057087566522,
+          "precision_parasitized": 0.9622736418511066,
+          "recall_parasitized": 0.9254958877600387,
+          "f1_parasitized": 0.9435265104808878,
+          "false_positives": 75,
+          "false_negatives": 154
+        },
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.55,
+          "accuracy": 0.9412191582002902,
+          "precision_parasitized": 0.9672131147540983,
+          "recall_parasitized": 0.9134010643444606,
+          "f1_parasitized": 0.9395371983080368,
+          "false_positives": 64,
+          "false_negatives": 179
+        },
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.6,
+          "accuracy": 0.9373488147073052,
+          "precision_parasitized": 0.9698544698544699,
+          "recall_parasitized": 0.9027576197387518,
+          "f1_parasitized": 0.9351039839639188,
+          "false_positives": 58,
+          "false_negatives": 201
+        },
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.65,
+          "accuracy": 0.9308176100628931,
+          "precision_parasitized": 0.9714134462678666,
+          "recall_parasitized": 0.8877600387034349,
+          "f1_parasitized": 0.9277047522750252,
+          "false_positives": 54,
+          "false_negatives": 232
+        },
+        {
+          "model": "mobilenetv2",
+          "threshold": 0.7,
+          "accuracy": 0.9269472665699081,
+          "precision_parasitized": 0.9752288637587506,
+          "recall_parasitized": 0.8761490082244799,
+          "f1_parasitized": 0.9230377166156982,
+          "false_positives": 46,
+          "false_negatives": 256
+        }
+      ],
+      "proposed_threshold": 0.35,
+      "eligible_alternative_thresholds": [
+        0.35,
+        0.4,
+        0.45
+      ]
+    },
+    "resnet50": {
+      "label": "ResNet50 frozen baseline",
+      "metrics_by_threshold": [
+        {
+          "model": "resnet50",
+          "threshold": 0.3,
+          "accuracy": 0.9455732946298984,
+          "precision_parasitized": 0.9462209302325582,
+          "recall_parasitized": 0.9448476052249637,
+          "f1_parasitized": 0.9455337690631809,
+          "false_positives": 111,
+          "false_negatives": 114
+        },
+        {
+          "model": "resnet50",
+          "threshold": 0.35,
+          "accuracy": 0.94581519109821,
+          "precision_parasitized": 0.9514943655071043,
+          "recall_parasitized": 0.9395258829221094,
+          "f1_parasitized": 0.9454722492697176,
+          "false_positives": 99,
+          "false_negatives": 125
+        },
+        {
+          "model": "resnet50",
+          "threshold": 0.4,
+          "accuracy": 0.9443638122883405,
+          "precision_parasitized": 0.9558312655086849,
+          "recall_parasitized": 0.9317851959361393,
+          "f1_parasitized": 0.9436550710436061,
+          "false_positives": 89,
+          "false_negatives": 141
+        },
+        {
+          "model": "resnet50",
+          "threshold": 0.45,
+          "accuracy": 0.9426705370101597,
+          "precision_parasitized": 0.9616548940464178,
+          "recall_parasitized": 0.9221093372036768,
+          "f1_parasitized": 0.9414670288960237,
+          "false_positives": 76,
+          "false_negatives": 161
+        },
+        {
+          "model": "resnet50",
+          "threshold": 0.5,
+          "accuracy": 0.940251572327044,
+          "precision_parasitized": 0.9647599591419816,
+          "recall_parasitized": 0.9138848572810837,
+          "f1_parasitized": 0.9386335403726709,
+          "false_positives": 69,
+          "false_negatives": 178
+        },
+        {
+          "model": "resnet50",
+          "threshold": 0.55,
+          "accuracy": 0.936381228834059,
+          "precision_parasitized": 0.9683281412253375,
+          "recall_parasitized": 0.9022738268021286,
+          "f1_parasitized": 0.9341347357876284,
+          "false_positives": 61,
+          "false_negatives": 202
+        },
+        {
+          "model": "resnet50",
+          "threshold": 0.6,
+          "accuracy": 0.9305757135945815,
+          "precision_parasitized": 0.971898197242842,
+          "recall_parasitized": 0.8867924528301887,
+          "f1_parasitized": 0.9273969137364027,
+          "false_positives": 53,
+          "false_negatives": 234
+        },
+        {
+          "model": "resnet50",
+          "threshold": 0.65,
+          "accuracy": 0.9267053701015965,
+          "precision_parasitized": 0.973175965665236,
+          "recall_parasitized": 0.8776003870343493,
+          "f1_parasitized": 0.9229203764945306,
+          "false_positives": 50,
+          "false_negatives": 253
+        },
+        {
+          "model": "resnet50",
+          "threshold": 0.7,
+          "accuracy": 0.9218674407353653,
+          "precision_parasitized": 0.9759825327510917,
+          "recall_parasitized": 0.865021770682148,
+          "f1_parasitized": 0.9171582457040266,
+          "false_positives": 44,
+          "false_negatives": 279
+        }
+      ],
+      "proposed_threshold": 0.3,
+      "eligible_alternative_thresholds": [
+        0.3,
+        0.35,
+        0.4,
+        0.45
+      ]
+    },
+    "mobilenetv2_finetune": {
+      "label": "A: MobileNetV2 fine-tuned",
+      "metrics_by_threshold": [
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.3,
+          "accuracy": 0.9598451862602806,
+          "precision_parasitized": 0.9576311988444872,
+          "recall_parasitized": 0.9622641509433962,
+          "f1_parasitized": 0.9599420849420849,
+          "false_positives": 88,
+          "false_negatives": 78
+        },
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.35,
+          "accuracy": 0.9615384615384616,
+          "precision_parasitized": 0.9653658536585366,
+          "recall_parasitized": 0.957426221577165,
+          "f1_parasitized": 0.9613796453728443,
+          "false_positives": 71,
+          "false_negatives": 88
+        },
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.4,
+          "accuracy": 0.9598451862602806,
+          "precision_parasitized": 0.9675356615838662,
+          "recall_parasitized": 0.9516207063376875,
+          "f1_parasitized": 0.9595121951219511,
+          "false_positives": 66,
+          "false_negatives": 100
+        },
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.45,
+          "accuracy": 0.9600870827285921,
+          "precision_parasitized": 0.9717261904761905,
+          "recall_parasitized": 0.9477503628447025,
+          "f1_parasitized": 0.9595885378398236,
+          "false_positives": 57,
+          "false_negatives": 108
+        },
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.5,
+          "accuracy": 0.9586357039187228,
+          "precision_parasitized": 0.9735264735264735,
+          "recall_parasitized": 0.9429124334784712,
+          "f1_parasitized": 0.9579749324158269,
+          "false_positives": 53,
+          "false_negatives": 118
+        },
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.55,
+          "accuracy": 0.9579100145137881,
+          "precision_parasitized": 0.9773071104387292,
+          "recall_parasitized": 0.9375907111756169,
+          "f1_parasitized": 0.957037037037037,
+          "false_positives": 45,
+          "false_negatives": 129
+        },
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.6,
+          "accuracy": 0.9559748427672956,
+          "precision_parasitized": 0.9791560752414845,
+          "recall_parasitized": 0.9317851959361393,
+          "f1_parasitized": 0.9548834903321766,
+          "false_positives": 41,
+          "false_negatives": 141
+        },
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.65,
+          "accuracy": 0.9542815674891146,
+          "precision_parasitized": 0.9795709908069459,
+          "recall_parasitized": 0.9279148524431543,
+          "f1_parasitized": 0.9530434782608695,
+          "false_positives": 40,
+          "false_negatives": 149
+        },
+        {
+          "model": "mobilenetv2_finetune",
+          "threshold": 0.7,
+          "accuracy": 0.9511369134010643,
+          "precision_parasitized": 0.9794344473007712,
+          "recall_parasitized": 0.9216255442670537,
+          "f1_parasitized": 0.9496510468594218,
+          "false_positives": 40,
+          "false_negatives": 162
+        }
+      ],
+      "proposed_threshold": 0.35,
+      "eligible_alternative_thresholds": [
+        0.3,
+        0.35,
+        0.4,
+        0.45
+      ]
+    },
+    "resnet50_finetune": {
+      "label": "B: ResNet50 fine-tuned",
+      "metrics_by_threshold": [
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.3,
+          "accuracy": 0.9671020803096275,
+          "precision_parasitized": 0.9763196842624569,
+          "recall_parasitized": 0.957426221577165,
+          "f1_parasitized": 0.966780654616512,
+          "false_positives": 48,
+          "false_negatives": 88
+        },
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.35,
+          "accuracy": 0.9663763909046927,
+          "precision_parasitized": 0.9781746031746031,
+          "recall_parasitized": 0.9540396710208031,
+          "f1_parasitized": 0.9659564046044575,
+          "false_positives": 44,
+          "false_negatives": 95
+        },
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.4,
+          "accuracy": 0.9668601838413159,
+          "precision_parasitized": 0.9825,
+          "recall_parasitized": 0.9506531204644412,
+          "f1_parasitized": 0.9663142365379886,
+          "false_positives": 35,
+          "false_negatives": 102
+        },
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.45,
+          "accuracy": 0.9654088050314465,
+          "precision_parasitized": 0.9834170854271357,
+          "recall_parasitized": 0.9467827769714562,
+          "f1_parasitized": 0.9647522800098595,
+          "false_positives": 33,
+          "false_negatives": 110
+        },
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.5,
+          "accuracy": 0.9639574262215772,
+          "precision_parasitized": 0.9838546922300706,
+          "recall_parasitized": 0.9433962264150944,
+          "f1_parasitized": 0.9632007903185972,
+          "false_positives": 32,
+          "false_negatives": 117
+        },
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.55,
+          "accuracy": 0.9627479438800194,
+          "precision_parasitized": 0.9838138593829034,
+          "recall_parasitized": 0.9409772617319787,
+          "f1_parasitized": 0.9619188921859546,
+          "false_positives": 32,
+          "false_negatives": 122
+        },
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.6,
+          "accuracy": 0.9622641509433962,
+          "precision_parasitized": 0.984779299847793,
+          "recall_parasitized": 0.9390420899854862,
+          "f1_parasitized": 0.9613670133729569,
+          "false_positives": 30,
+          "false_negatives": 126
+        },
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.65,
+          "accuracy": 0.9605708756652153,
+          "precision_parasitized": 0.9867075664621677,
+          "recall_parasitized": 0.9337203676826318,
+          "f1_parasitized": 0.9594829729057918,
+          "false_positives": 26,
+          "false_negatives": 137
+        },
+        {
+          "model": "resnet50_finetune",
+          "threshold": 0.7,
+          "accuracy": 0.9591194968553459,
+          "precision_parasitized": 0.987667009249743,
+          "recall_parasitized": 0.9298500241896468,
+          "f1_parasitized": 0.9578868676800398,
+          "false_positives": 24,
+          "false_negatives": 145
+        }
+      ],
+      "proposed_threshold": 0.3,
+      "eligible_alternative_thresholds": [
+        0.3,
+        0.35,
+        0.4,
+        0.45
+      ]
+    },
+    "custom_cnn_no_augmentation": {
+      "label": "C: Custom CNN without augmentation",
+      "metrics_by_threshold": [
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.3,
+          "accuracy": 0.9617803580067731,
+          "precision_parasitized": 0.9582333173307729,
+          "recall_parasitized": 0.9656507014997581,
+          "f1_parasitized": 0.9619277108433735,
+          "false_positives": 87,
+          "false_negatives": 71
+        },
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.35,
+          "accuracy": 0.9617803580067731,
+          "precision_parasitized": 0.9608884596813134,
+          "recall_parasitized": 0.9627479438800194,
+          "f1_parasitized": 0.9618173030449492,
+          "false_positives": 81,
+          "false_negatives": 77
+        },
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.4,
+          "accuracy": 0.9610546686018384,
+          "precision_parasitized": 0.962172647914646,
+          "recall_parasitized": 0.9598451862602806,
+          "f1_parasitized": 0.9610075078711552,
+          "false_positives": 78,
+          "false_negatives": 83
+        },
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.45,
+          "accuracy": 0.9598451862602806,
+          "precision_parasitized": 0.9643380556912555,
+          "recall_parasitized": 0.9550072568940493,
+          "f1_parasitized": 0.9596499756927563,
+          "false_positives": 73,
+          "false_negatives": 93
+        },
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.5,
+          "accuracy": 0.9591194968553459,
+          "precision_parasitized": 0.9661100196463654,
+          "recall_parasitized": 0.9516207063376875,
+          "f1_parasitized": 0.958810626370948,
+          "false_positives": 69,
+          "false_negatives": 100
+        },
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.55,
+          "accuracy": 0.9576681180454766,
+          "precision_parasitized": 0.9692460317460317,
+          "recall_parasitized": 0.9453313981615868,
+          "f1_parasitized": 0.9571393583149644,
+          "false_positives": 62,
+          "false_negatives": 113
+        },
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.6,
+          "accuracy": 0.9559748427672956,
+          "precision_parasitized": 0.9705441837244134,
+          "recall_parasitized": 0.9404934687953556,
+          "f1_parasitized": 0.9552825552825553,
+          "false_positives": 59,
+          "false_negatives": 123
+        },
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.65,
+          "accuracy": 0.9530720851475568,
+          "precision_parasitized": 0.9727410398788491,
+          "recall_parasitized": 0.9322689888727624,
+          "f1_parasitized": 0.9520750988142291,
+          "false_positives": 54,
+          "false_negatives": 140
+        },
+        {
+          "model": "custom_cnn_no_augmentation",
+          "threshold": 0.7,
+          "accuracy": 0.9482341557813256,
+          "precision_parasitized": 0.9743983614951357,
+          "recall_parasitized": 0.9206579583938075,
+          "f1_parasitized": 0.9467661691542288,
+          "false_positives": 50,
+          "false_negatives": 164
+        }
+      ],
+      "proposed_threshold": 0.3,
+      "eligible_alternative_thresholds": [
+        0.3,
+        0.35,
+        0.4,
+        0.45
+      ]
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "experiment_id": "C",
+  "model": "custom_cnn_no_augmentation",
+  "description": "Custom CNN trained without random augmentation, compared with the Phase 4 custom CNN baseline that used augmentation",
+  "started_utc": "2026-12-21T14:47:04.645168+00:00",
+  "baseline_checkpoint": "random initialization",
+  "baseline_checkpoint_sha256": null,
+  "initial_validation_metrics_before_finetuning": null,
+  "layers": null,
+  "saved_checkpoint_layers": null,
+  "batch_normalization_moving_statistics_unchanged": null,
+  "preprocessing": "Rescaling by 1/255 inside the model, applied once to RGB values from 0 to 255.",
+  "augmentation": "No random augmentation on training images. The Phase 4 baseline used random horizontal and vertical flips and random rotation from -15 to +15 degrees.",
+  "learning_rate": 0.001,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "stopping_rule": {
+    "monitor": "val_loss",
+    "patience": 5,
+    "restore_best_weights": true
+  },
+  "checkpoint_selection_criterion": "lowest validation loss, save_best_only=true",
+  "seed": 42,
+  "training_seconds": 635.0029296419998,
+  "training_minutes": 10.583382160699996,
+  "epochs_completed": 15,
+  "best_epoch_by_val_loss": 10,
+  "best_epoch_val_loss": 0.12980547547340393,
+  "parameters": {
+    "trainable_parameters": 249505,
+    "non_trainable_parameters": 704,
+    "total_parameters": 250209
+  },
+  "parameters_of_saved_checkpoint": {
+    "trainable_parameters": 249505,
+    "non_trainable_parameters": 704,
+    "total_parameters": 250209
+  },
+  "checkpoint": "outputs/checkpoints/phase5/custom_cnn_no_augmentation/best.keras",
+  "checkpoint_sha256": "aad5b1aa17d4292b927a96acadfc5ab1d8486bf8b1c431839cee0ffc99a28f36",
+  "checkpoint_size_bytes": 3092365,
+  "checkpoint_size_mib": 2.9491090774536133,
+  "validation_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.9591194968553459,
+    "precision_parasitized": 0.9661100196463654,
+    "recall_parasitized": 0.9516207063376875,
+    "f1_parasitized": 0.958810626370948,
+    "roc_auc": 0.9881097411836519,
+    "confusion_matrix": {
+      "labels": [
+        "Uninfected (0)",
+        "Parasitized (1)"
+      ],
+      "rows": "actual",
+      "columns": "predicted",
+      "matrix": [
+        [
+          1998,
+          69
+        ],
+        [
+          100,
+          1967
+        ]
+      ],
+      "true_uninfected_predicted_uninfected": 1998,
+      "true_uninfected_predicted_parasitized": 69,
+      "true_parasitized_predicted_uninfected": 100,
+      "true_parasitized_predicted_parasitized": 1967
+    },
+    "samples": 4134
+  },
+  "split_file_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "evaluation_split": "validation",
+  "test_split_used": false,
+  "errors_or_retries": [],
+  "history": {
+    "accuracy": [
+      0.89289790391922,
+      0.9538102746009827,
+      0.9560912251472473,
+      0.9580093026161194,
+      0.9579575061798096,
+      0.9601348042488098,
+      0.960860550403595,
+      0.9609642028808594,
+      0.961171567440033,
+      0.9612752795219421,
+      0.962467610836029,
+      0.9620010256767273,
+      0.9634007215499878,
+      0.9623638987541199,
+      0.9631415009498596
+    ],
+    "auc": [
+      0.9498316645622253,
+      0.9784057140350342,
+      0.9807527661323547,
+      0.9815934896469116,
+      0.9835792779922485,
+      0.9852644205093384,
+      0.9857277274131775,
+      0.9865683317184448,
+      0.9878998398780823,
+      0.9880797266960144,
+      0.9885579347610474,
+      0.988000750541687,
+      0.9895564317703247,
+      0.9894316792488098,
+      0.9897180199623108
+    ],
+    "loss": [
+      0.29315969347953796,
+      0.15924076735973358,
+      0.15063658356666565,
+      0.14491012692451477,
+      0.13935963809490204,
+      0.13254192471504211,
+      0.13161662220954895,
+      0.12761476635932922,
+      0.12309315800666809,
+      0.12256279587745667,
+      0.1191561296582222,
+      0.12122341245412827,
+      0.11597377061843872,
+      0.11765201389789581,
+      0.1155095249414444
+    ],
+    "val_accuracy": [
+      0.944847583770752,
+      0.865505576133728,
+      0.5091920495033264,
+      0.9005805253982544,
+      0.8947750329971313,
+      0.9605708718299866,
+      0.9426705241203308,
+      0.9409772753715515,
+      0.958635687828064,
+      0.9591194987297058,
+      0.9554910659790039,
+      0.9528301954269409,
+      0.9571843147277832,
+      0.9477503895759583,
+      0.9484760761260986
+    ],
+    "val_auc": [
+      0.9732127785682678,
+      0.8686486482620239,
+      0.97258061170578,
+      0.9748216867446899,
+      0.9784056544303894,
+      0.9826770424842834,
+      0.9822947978973389,
+      0.9830864071846008,
+      0.986454427242279,
+      0.9878831505775452,
+      0.9856135249137878,
+      0.9867287278175354,
+      0.9880059957504272,
+      0.9841172099113464,
+      0.9843062162399292
+    ],
+    "val_loss": [
+      0.1869145780801773,
+      0.47834351658821106,
+      1.025673508644104,
+      0.24265770614147186,
+      0.24781133234500885,
+      0.14405971765518188,
+      0.16888359189033508,
+      0.17374035716056824,
+      0.13283230364322662,
+      0.12980547547340393,
+      0.14220108091831207,
+      0.1505587249994278,
+      0.13444995880126953,
+      0.16147597134113312,
+      0.16171449422836304
+    ],
+    "learning_rate": [
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0005000000237487257,
+      0.0005000000237487257,
+      0.0002500000118743628,
+      0.0002500000118743628,
+      0.0002500000118743628,
+      0.0001250000059371814,
+      0.0001250000059371814,
+      0.0001250000059371814,
+      0.0001250000059371814,
+      6.25000029685907e-05,
+      6.25000029685907e-05,
+      3.125000148429535e-05
+    ]
+  }
+}

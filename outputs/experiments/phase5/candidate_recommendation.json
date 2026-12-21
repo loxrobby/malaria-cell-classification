@@ -1,0 +1,33 @@
+{
+  "evaluation_split": "validation",
+  "test_split_used": false,
+  "recommended_candidate": "custom_cnn",
+  "recommended_checkpoint": "outputs/checkpoints/custom_cnn/best.keras",
+  "candidate_description": "Phase 4 custom CNN baseline, trained with the baseline augmentation",
+  "default_comparison_threshold": 0.5,
+  "proposed_threshold": 0.35,
+  "threshold_selection_rule": "Keep 0.5 as the proposed threshold unless another threshold in the listed range has higher parasitized recall than the same model at 0.5 and validation F1 at least as high as that model at 0.5. If more than one threshold meets both conditions, choose the one with the highest validation F1. If F1 is tied, choose the threshold closest to 0.5.",
+  "status": "Recommendation based on validation data. The final test evaluation is pending.",
+  "reasons": [
+    "At threshold 0.5, the custom CNN baseline has the highest parasitized recall of the six compared models, 95.40%, and the fewest missed parasitized validation images, 95.",
+    "Its validation F1 is 95.96% and its ROC-AUC is 0.9907.",
+    "Its checkpoint is 2.95 MiB, and the stored model weights occupy about 0.95 MiB. This is the smallest model among the six.",
+    "The architecture is small and straightforward to explain.",
+    "Reloading its checkpoint reproduced the saved validation decisions, with a maximum absolute score difference of about 1.2e-7.",
+    "At the proposed threshold 0.35, its validation parasitized recall is 96.76% and its validation F1 is 96.22%. This threshold was selected by the predeclared rule and can overfit the validation set."
+  ],
+  "tradeoffs": [
+    "Fine-tuned ResNet50 has the highest validation accuracy at threshold 0.5, 96.40%, the highest validation F1, 96.32%, and the highest ROC-AUC, 0.9933.",
+    "Fine-tuned ResNet50 has lower parasitized recall at threshold 0.5, 94.34%, with 117 missed parasitized validation images.",
+    "The fine-tuned ResNet50 checkpoint is 204.73 MiB because it stores optimizer state. Its model weights occupy about 89.99 MiB.",
+    "Fine-tuned ResNet50 requires the custom ResNet50Preprocess layer to be registered when the checkpoint is loaded.",
+    "The unweighted mean of per-group parasitized recall is 92.99% for the custom CNN baseline and 90.27% for fine-tuned ResNet50."
+  ],
+  "limitations": [
+    "All comparisons use validation data, which was also used for checkpoint selection and early stopping.",
+    "Parasitized validation images are concentrated in a few patient groups.",
+    "Group-level summaries are not independent clinical estimates.",
+    "No model has been evaluated on the test set in this phase.",
+    "Validation results do not establish test accuracy and are not a public-facing performance claim."
+  ]
+}

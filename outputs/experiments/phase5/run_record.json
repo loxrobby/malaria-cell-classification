@@ -1,0 +1,67 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "executable": "/home/elzok/.venvs/malaria-prediction-tf/bin/python",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "packages": {
+      "tensorflow": "2.22.0",
+      "keras": "3.16.0",
+      "numpy": "2.5.5",
+      "nvidia-cublas-cu12": "12.9.3.13",
+      "nvidia-cuda-runtime-cu12": "12.9.79",
+      "nvidia-cudnn-cu12": "9.29.0.40",
+      "nvidia-cuda-nvcc-cu12": "12.9.86",
+      "nvidia-cuda-cupti-cu12": "12.9.79"
+    },
+    "tensorflow_built_with_cuda": true
+  },
+  "gpu": {
+    "gpu_devices": [
+      "/physical_device:GPU:0"
+    ],
+    "gpu_name": "NVIDIA GeForce RTX 3060",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "test_operation_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+    "memory_growth": [
+      true
+    ],
+    "memory_info_bytes_at_start": {
+      "current": 17920,
+      "peak": 50688
+    }
+  },
+  "split_file_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "phase4_baseline_files_before": {
+    "outputs/checkpoints/custom_cnn/best.keras": "4c9f57034d5258d96676178747eb9aed89296e3954d49d1b0f27ed71d4c7bec4",
+    "outputs/experiments/custom_cnn/validation_scores.npy": "e4f7eeaf04921338a89341f2b5bc1b6aa85f140f06b69889227b122ee21021f1",
+    "outputs/experiments/custom_cnn/result.json": "1db3115695e547f124af2031fe698123077871b7b825f487f087049115643aab",
+    "outputs/checkpoints/mobilenetv2/best.keras": "2e9f6fde767d2201b803b5538aa625f1f7747d1bc1160c6ebcc06b9e3a705b6c",
+    "outputs/experiments/mobilenetv2/validation_scores.npy": "0c05ada6c363df3b5b6c75fdbfe54e6a8b6e212e064dcf1c245fcbc344142321",
+    "outputs/experiments/mobilenetv2/result.json": "0123766ef14a05afce62ced3d9748886a7e0e5e0b560ce8db56e39e2eaad3778",
+    "outputs/checkpoints/resnet50/best.keras": "8fc21759ee75f3be5db691499b74f9a2adea8f3e0f3b9f076ec91b2e145431ad",
+    "outputs/experiments/resnet50/validation_scores.npy": "342b4870a60c70f6253c35ca975ba12b4aa69759cc521b886882c12aa6dc7469",
+    "outputs/experiments/resnet50/result.json": "8ed1b26a9a0b6708eefb797d7ee49fbfc20edc63c4ea864ac236060b8fa991c2"
+  },
+  "phase4_baseline_files_after": {
+    "outputs/checkpoints/custom_cnn/best.keras": "4c9f57034d5258d96676178747eb9aed89296e3954d49d1b0f27ed71d4c7bec4",
+    "outputs/experiments/custom_cnn/validation_scores.npy": "e4f7eeaf04921338a89341f2b5bc1b6aa85f140f06b69889227b122ee21021f1",
+    "outputs/experiments/custom_cnn/result.json": "1db3115695e547f124af2031fe698123077871b7b825f487f087049115643aab",
+    "outputs/checkpoints/mobilenetv2/best.keras": "2e9f6fde767d2201b803b5538aa625f1f7747d1bc1160c6ebcc06b9e3a705b6c",
+    "outputs/experiments/mobilenetv2/validation_scores.npy": "0c05ada6c363df3b5b6c75fdbfe54e6a8b6e212e064dcf1c245fcbc344142321",
+    "outputs/experiments/mobilenetv2/result.json": "0123766ef14a05afce62ced3d9748886a7e0e5e0b560ce8db56e39e2eaad3778",
+    "outputs/checkpoints/resnet50/best.keras": "8fc21759ee75f3be5db691499b74f9a2adea8f3e0f3b9f076ec91b2e145431ad",
+    "outputs/experiments/resnet50/validation_scores.npy": "342b4870a60c70f6253c35ca975ba12b4aa69759cc521b886882c12aa6dc7469",
+    "outputs/experiments/resnet50/result.json": "8ed1b26a9a0b6708eefb797d7ee49fbfc20edc63c4ea864ac236060b8fa991c2"
+  },
+  "phase4_baseline_files_unchanged": true,
+  "plan_sha256": "5c785f2b3d4f5c0605fbaadbc787a1abacf11787deec6263f4ce53956bdd6900",
+  "test_split_used": false
+}

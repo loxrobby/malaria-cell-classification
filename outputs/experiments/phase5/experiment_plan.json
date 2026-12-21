@@ -1,0 +1,131 @@
+{
+  "phase": 5,
+  "status": "predeclared before any Phase 5 improvement training",
+  "evaluation_split": "validation",
+  "test_split_used": false,
+  "frozen_split_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "rules": [
+    "Run only experiments A, B, and C.",
+    "Do not run a broad hyperparameter search.",
+    "If a planned experiment fails for a technical reason, fix the issue and document the retry.",
+    "Do not try arbitrary variations to reach 96% validation accuracy.",
+    "Train sequentially on the RTX 3060.",
+    "Preserve the Phase 4 baseline checkpoints and results.",
+    "Compare models using validation data only.",
+    "Do not evaluate any model on the test set."
+  ],
+  "shared_settings": {
+    "image_size": [224, 224],
+    "batch_size": 32,
+    "seed": 42,
+    "optimizer": "Adam",
+    "loss": "binary_crossentropy",
+    "max_epochs": 30,
+    "early_stopping": {
+      "monitor": "val_loss",
+      "patience": 5,
+      "restore_best_weights": true
+    },
+    "checkpoint_selection": "lowest validation loss, save_best_only=true",
+    "reduce_learning_rate": {
+      "monitor": "val_loss",
+      "factor": 0.5,
+      "patience": 2,
+      "min_lr": 1e-6
+    },
+    "comparison_threshold": 0.5,
+    "labels": {"0": "Uninfected", "1": "Parasitized"}
+  },
+  "experiments": [
+    {
+      "id": "A",
+      "name": "mobilenetv2_finetune",
+      "description": "MobileNetV2 partial fine-tuning",
+      "starting_checkpoint": "outputs/checkpoints/mobilenetv2/best.keras",
+      "starting_checkpoint_role": "best frozen-baseline checkpoint selected by lowest validation loss in Phase 4",
+      "unfrozen_portion": "Base layers from index 125, block_14_expand, through index 153, out_relu. This includes MobileNetV2 blocks 14, 15, and 16 and the final Conv_1 convolution.",
+      "frozen_portion": "Base layers from index 0 through index 124, ending at block_13_project_BN. Every BatchNormalization layer in the base remains frozen, including BatchNormalization layers inside the unfrozen upper portion.",
+      "batch_normalization": "All BatchNormalization layers stay non-trainable. The pretrained base is called with training=False, so BatchNormalization uses its stored moving mean and variance during fine-tuning and inference.",
+      "classification_head": "The existing global average pooling, dropout 0.2, and sigmoid output remain trainable.",
+      "recompile_after_changing_trainable_layers": true,
+      "learning_rate": 1e-5,
+      "preprocessing": "Keras MobileNetV2 preprocessing inside the model: x / 127.5 - 1, applied once to RGB values from 0 to 255.",
+      "augmentation": "Training only: random horizontal and vertical flips and random rotation from -15 to +15 degrees. Validation is not augmented.",
+      "output_checkpoint": "outputs/checkpoints/phase5/mobilenetv2_finetune/best.keras",
+      "output_experiment": "outputs/experiments/phase5/mobilenetv2_finetune"
+    },
+    {
+      "id": "B",
+      "name": "resnet50_finetune",
+      "description": "ResNet50 partial fine-tuning",
+      "starting_checkpoint": "outputs/checkpoints/resnet50/best.keras",
+      "starting_checkpoint_role": "best frozen-baseline checkpoint selected by lowest validation loss in Phase 4",
+      "unfrozen_portion": "Base layers from index 143, conv5_block1_1_conv, through index 174, conv5_block3_out. This is the conv5 stage: conv5_block1, conv5_block2, and conv5_block3.",
+      "frozen_portion": "Base layers from index 0 through index 142, ending at conv4_block6_out. Every BatchNormalization layer in the base remains frozen, including BatchNormalization layers inside conv5.",
+      "batch_normalization": "All BatchNormalization layers stay non-trainable. The pretrained base is called with training=False, so BatchNormalization uses its stored moving mean and variance during fine-tuning and inference.",
+      "classification_head": "The existing global average pooling, dropout 0.2, and sigmoid output remain trainable.",
+      "recompile_after_changing_trainable_layers": true,
+      "learning_rate": 1e-5,
+      "preprocessing": "Keras ResNet50 preprocessing inside the model: RGB to BGR and subtraction of ImageNet means [103.939, 116.779, 123.68], applied once.",
+      "augmentation": "Training only: random horizontal and vertical flips and random rotation from -15 to +15 degrees. Validation is not augmented.",
+      "custom_layer_registration": "Import src/models.py before loading the checkpoint so ResNet50Preprocess is registered.",
+      "output_checkpoint": "outputs/checkpoints/phase5/resnet50_finetune/best.keras",
+      "output_experiment": "outputs/experiments/phase5/resnet50_finetune"
+    },
+    {
+      "id": "C",
+      "name": "custom_cnn_no_augmentation",
+      "description": "Custom CNN trained without random augmentation, compared with the Phase 4 custom CNN baseline that used augmentation",
+      "starting_checkpoint": null,
+      "initialization": "Train the same custom CNN architecture from random initialization, as the Phase 4 baseline did.",
+      "comparison_baseline": "outputs/checkpoints/custom_cnn/best.keras and outputs/experiments/custom_cnn/validation_scores.npy",
+      "augmentation": "No random augmentation on training images. The Phase 4 baseline used random horizontal and vertical flips and random rotation from -15 to +15 degrees.",
+      "preprocessing": "Rescaling by 1/255 inside the model, applied once to RGB values from 0 to 255.",
+      "learning_rate": 0.001,
+      "other_settings": "Same frozen split, architecture, batch size, seed, optimizer, loss, maximum epochs, early stopping, checkpoint rule, and learning-rate reduction as the Phase 4 custom CNN baseline.",
+      "unavoidable_differences": [
+        "Training without augmentation changes which image variations the model sees.",
+        "GPU operations can differ slightly between runs even with the same seed.",
+        "Removing augmentation can change how many epochs run before early stopping."
+      ],
+      "output_checkpoint": "outputs/checkpoints/phase5/custom_cnn_no_augmentation/best.keras",
+      "output_experiment": "outputs/experiments/phase5/custom_cnn_no_augmentation"
+    }
+  ],
+  "threshold_analysis": {
+    "data": "validation scores only",
+    "thresholds": [0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70],
+    "default_comparison_threshold": 0.5,
+    "selection_rule": "Keep 0.5 as the proposed threshold unless another threshold in the listed range has higher parasitized recall than the same model at 0.5 and validation F1 at least as high as that model at 0.5. If more than one threshold meets both conditions, choose the one with the highest validation F1. If F1 is tied, choose the threshold closest to 0.5.",
+    "reason": "The rule considers missed parasitized cells and F1. It does not select a threshold solely because it gives the highest accuracy.",
+    "limitation": "Choosing a threshold from validation results can overfit the validation set."
+  },
+  "candidate_comparison": {
+    "models": [
+      "Phase 4 custom CNN",
+      "Phase 4 MobileNetV2, frozen base",
+      "Phase 4 ResNet50, frozen base",
+      "Phase 5 experiment A, MobileNetV2 partial fine-tuning",
+      "Phase 5 experiment B, ResNet50 partial fine-tuning",
+      "Phase 5 experiment C, custom CNN without augmentation"
+    ],
+    "factors": [
+      "validation accuracy, precision, recall, F1, and ROC-AUC at threshold 0.5",
+      "patient-group validation performance and group sizes",
+      "checkpoint size and expected server resource use",
+      "reload consistency",
+      "complexity and ease of explanation",
+      "signs of overfitting"
+    ]
+  },
+  "reload_consistency_tolerance": {
+    "purpose": "Distinguish small floating-point differences from changes caused by incorrect preprocessing or a failed model load.",
+    "score_absolute_tolerance": 0.01,
+    "class_decisions": "Report the number of predicted classes that change at threshold 0.5 separately from score differences.",
+    "incorrect_preprocessing_check": "Compare preprocessing-layer outputs with the expected Keras preprocessing, and compare predictions after deliberately applying the wrong scaling. A preprocessing mismatch is expected to change scores by much more than the numerical tolerance."
+  }
+}

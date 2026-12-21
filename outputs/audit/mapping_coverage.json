@@ -1,0 +1,37 @@
+{
+  "classes": {
+    "Parasitized": {
+      "mapping_rows": 151,
+      "unique_mapping_keys": 151,
+      "duplicate_mapping_keys": {},
+      "mapped_filename_references": 13779,
+      "unique_mapped_filenames": 13779,
+      "local_png_files": 13779,
+      "local_png_files_mapped_exactly_once": 13779,
+      "local_png_files_without_mapping": [],
+      "mapped_filenames_missing_from_disk": [],
+      "filenames_listed_more_than_once": {},
+      "filenames_whose_prefix_differs_from_mapping_key": [],
+      "empty_mapping_rows": [],
+      "failures": []
+    },
+    "Uninfected": {
+      "mapping_rows": 201,
+      "unique_mapping_keys": 201,
+      "duplicate_mapping_keys": {},
+      "mapped_filename_references": 13779,
+      "unique_mapped_filenames": 13779,
+      "local_png_files": 13779,
+      "local_png_files_mapped_exactly_once": 13779,
+      "local_png_files_without_mapping": [],
+      "mapped_filenames_missing_from_disk": [],
+      "filenames_listed_more_than_once": {},
+      "filenames_whose_prefix_differs_from_mapping_key": [],
+      "empty_mapping_rows": [],
+      "failures": []
+    }
+  },
+  "passed": true,
+  "failures": [],
+  "filenames_listed_in_both_class_mappings": []
+}

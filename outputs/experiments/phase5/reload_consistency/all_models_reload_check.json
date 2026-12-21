@@ -1,0 +1,99 @@
+{
+  "evaluation_split": "validation",
+  "test_split_used": false,
+  "score_tolerance": 0.01,
+  "models": {
+    "custom_cnn": {
+      "checkpoint": "outputs/checkpoints/custom_cnn/best.keras",
+      "maximum_absolute_score_difference": 1.1920928955078125e-07,
+      "mean_absolute_score_difference": 1.931131476951009e-09,
+      "median_absolute_score_difference": 0.0,
+      "within_tolerance": true,
+      "changed_classes_at_threshold_0_5": 0,
+      "changed_saved_scores": [],
+      "repeated_prediction_maximum_difference": 0.0,
+      "saved_accuracy": 0.9598451862602806,
+      "reloaded_accuracy": 0.9598451862602806,
+      "preprocessing_layers": [
+        "scale_to_0_1"
+      ]
+    },
+    "mobilenetv2": {
+      "checkpoint": "outputs/checkpoints/mobilenetv2/best.keras",
+      "maximum_absolute_score_difference": 0.002972722053527832,
+      "mean_absolute_score_difference": 0.00017681661120150238,
+      "median_absolute_score_difference": 3.64379957318306e-05,
+      "within_tolerance": true,
+      "changed_classes_at_threshold_0_5": 1,
+      "changed_saved_scores": [
+        0.49933499097824097
+      ],
+      "repeated_prediction_maximum_difference": 0.0,
+      "saved_accuracy": 0.9446057087566522,
+      "reloaded_accuracy": 0.9448476052249637,
+      "preprocessing_layers": [
+        "mobilenetv2_preprocess"
+      ]
+    },
+    "resnet50": {
+      "checkpoint": "outputs/checkpoints/resnet50/best.keras",
+      "maximum_absolute_score_difference": 0.0008426308631896973,
+      "mean_absolute_score_difference": 3.654256943264045e-05,
+      "median_absolute_score_difference": 9.417533874511719e-06,
+      "within_tolerance": true,
+      "changed_classes_at_threshold_0_5": 0,
+      "changed_saved_scores": [],
+      "repeated_prediction_maximum_difference": 0.0,
+      "saved_accuracy": 0.940251572327044,
+      "reloaded_accuracy": 0.940251572327044,
+      "preprocessing_layers": [
+        "resnet50_preprocess"
+      ]
+    },
+    "mobilenetv2_finetune": {
+      "checkpoint": "outputs/checkpoints/phase5/mobilenetv2_finetune/best.keras",
+      "maximum_absolute_score_difference": 0.005345523357391357,
+      "mean_absolute_score_difference": 0.00015519028238486499,
+      "median_absolute_score_difference": 1.5890575014054775e-05,
+      "within_tolerance": true,
+      "changed_classes_at_threshold_0_5": 0,
+      "changed_saved_scores": [],
+      "repeated_prediction_maximum_difference": 0.0,
+      "saved_accuracy": 0.9586357039187228,
+      "reloaded_accuracy": 0.9586357039187228,
+      "preprocessing_layers": [
+        "mobilenetv2_preprocess"
+      ]
+    },
+    "resnet50_finetune": {
+      "checkpoint": "outputs/checkpoints/phase5/resnet50_finetune/best.keras",
+      "maximum_absolute_score_difference": 0.001281440258026123,
+      "mean_absolute_score_difference": 1.7436208509025164e-05,
+      "median_absolute_score_difference": 5.392357707023621e-07,
+      "within_tolerance": true,
+      "changed_classes_at_threshold_0_5": 0,
+      "changed_saved_scores": [],
+      "repeated_prediction_maximum_difference": 0.0,
+      "saved_accuracy": 0.9639574262215772,
+      "reloaded_accuracy": 0.9639574262215772,
+      "preprocessing_layers": [
+        "resnet50_preprocess"
+      ]
+    },
+    "custom_cnn_no_augmentation": {
+      "checkpoint": "outputs/checkpoints/phase5/custom_cnn_no_augmentation/best.keras",
+      "maximum_absolute_score_difference": 0.00026792287826538086,
+      "mean_absolute_score_difference": 6.856078471173532e-06,
+      "median_absolute_score_difference": 1.8477439880371094e-06,
+      "within_tolerance": true,
+      "changed_classes_at_threshold_0_5": 0,
+      "changed_saved_scores": [],
+      "repeated_prediction_maximum_difference": 0.0,
+      "saved_accuracy": 0.9591194968553459,
+      "reloaded_accuracy": 0.9591194968553459,
+      "preprocessing_layers": [
+        "scale_to_0_1"
+      ]
+    }
+  }
+}

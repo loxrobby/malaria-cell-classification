@@ -1,0 +1,108 @@
+{
+  "original_mapping_keys_by_class": {
+    "Parasitized": 151,
+    "Uninfected": 201
+  },
+  "distinct_original_mapping_keys_across_classes": 201,
+  "mapping_keys_present_in_both_classes": 151,
+  "mapping_keys_only_in_parasitized": [],
+  "mapping_keys_only_in_uninfected": [
+    "C12NThinF",
+    "C13NThinF",
+    "C1_thinF",
+    "C201ThinF",
+    "C202ThinF",
+    "C203ThinF",
+    "C204ThinF",
+    "C205ThinF",
+    "C206ThinF",
+    "C207ThinF",
+    "C208ThinF",
+    "C209ThinF",
+    "C210ThinF",
+    "C211ThinF",
+    "C212ThinF",
+    "C213ThinF",
+    "C214ThinF",
+    "C215ThinF",
+    "C216ThinF",
+    "C217ThinF",
+    "C218ThinF",
+    "C219ThinF",
+    "C220ThinF",
+    "C221ThinF",
+    "C222ThinF",
+    "C223ThinF",
+    "C224ThinF",
+    "C225ThinF",
+    "C226ThinF",
+    "C227ThinF",
+    "C228ThinF",
+    "C229ThinF",
+    "C230ThinF",
+    "C231ThinF",
+    "C232ThinF",
+    "C233ThinF",
+    "C234ThinF",
+    "C235ThinF",
+    "C236ThinF",
+    "C237ThinF",
+    "C238NThinF",
+    "C239ThinF",
+    "C240ThinF",
+    "C241NThinF",
+    "C2NThinF",
+    "C3thin_original",
+    "C4thin_original",
+    "C5NThinF",
+    "C6NThinF",
+    "C7NthinF"
+  ],
+  "canonical_patient_groups": 200,
+  "canonical_groups_by_class_composition": {
+    "both_classes": 150,
+    "uninfected_only": 50
+  },
+  "keys_with_patient_token": 151,
+  "keys_without_patient_token": 50,
+  "distinct_patient_token_numbers": 150,
+  "patient_token_number_range": [
+    1,
+    150
+  ],
+  "patient_token_numbers_shared_by_multiple_keys": {
+    "P8": [
+      "C47P8thinOriginalOlympusCX21",
+      "C47P8thin_Original_Motic"
+    ]
+  },
+  "case_numbers_shared_by_multiple_keys": {
+    "C47": [
+      "C47P8thinOriginalOlympusCX21",
+      "C47P8thin_Original_Motic"
+    ]
+  },
+  "case_numbers_shared_between_keys_with_and_without_patient_token": [],
+  "cross_class_incompatible_canonical_ids": [],
+  "p8_microscope_keys_found": [
+    "C47P8thinOriginalOlympusCX21",
+    "C47P8thin_Original_Motic"
+  ],
+  "p8_canonical_groups": [
+    "P008"
+  ],
+  "p8_merge_reason": "The NLM downloads page states that the slide images for the parasitized patient ID 'C47P8thinOriginal' are read from two different microscope models (Olympus and Motif; the filenames use 'Motic'). Both mapping keys contain patient token P8 and case number C47, and both occur in both classes.",
+  "groups_with_multiple_mapping_keys": [
+    {
+      "patient_group_id": "P008",
+      "mapping_keys": "C47P8thinOriginalOlympusCX21 | C47P8thin_Original_Motic",
+      "mapping_key_count": 2,
+      "grouping_rule": "patient_token_P8_microscope_merge",
+      "class_composition": "both_classes",
+      "parasitized_images": 10,
+      "uninfected_images": 134,
+      "total_images": 144
+    }
+  ],
+  "unexpected_multi_key_groups": []
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "failures": [],
+  "classes": {
+    "Parasitized": {
+      "local_png_files": 13779,
+      "local_png_files_mapped_exactly_once": 13779,
+      "local_png_files_without_mapping": 0,
+      "mapped_filenames_missing_from_disk": 0,
+      "failures": []
+    },
+    "Uninfected": {
+      "local_png_files": 13779,
+      "local_png_files_mapped_exactly_once": 13779,
+      "local_png_files_without_mapping": 0,
+      "mapped_filenames_missing_from_disk": 0,
+      "failures": []
+    }
+  },
+  "test_rows_refused": true,
+  "test_rows_refusal": "Split 'test' is not available during model development. Only training and validation are loaded before the final evaluation.",
+  "test_dataset_refused": true,
+  "split_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  }
+}

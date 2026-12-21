@@ -1,0 +1,112 @@
+{
+  "configuration": {
+    "image_size": [
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "seed": 42,
+    "max_epochs": 30,
+    "loss": "binary_crossentropy",
+    "optimizer": "Adam",
+    "learning_rates": {
+      "custom_cnn": 0.001,
+      "mobilenetv2": 0.001,
+      "resnet50": 0.001
+    },
+    "early_stopping": {
+      "monitor": "val_loss",
+      "patience": 5,
+      "restore_best_weights": true
+    },
+    "checkpoint": {
+      "monitor": "val_loss",
+      "save_best_only": true
+    },
+    "reduce_learning_rate": {
+      "monitor": "val_loss",
+      "factor": 0.5,
+      "patience": 2,
+      "min_lr": 1e-06
+    },
+    "decision_threshold": 0.5,
+    "positive_class": "Parasitized (label 1)",
+    "augmentation": {
+      "applied_to": "training only",
+      "flip": "horizontal_and_vertical",
+      "rotation_degrees": [
+        -15,
+        15
+      ],
+      "fill": "constant black, value 0",
+      "optional_zoom": false,
+      "optional_translation": false
+    },
+    "input_to_model": "RGB float32, 224 x 224, values 0 to 255",
+    "model_preprocessing": {
+      "custom_cnn": "Rescaling(1/255): values from 0 to 1",
+      "mobilenetv2": "Keras MobileNetV2 preprocessing: x / 127.5 - 1, values from -1 to 1",
+      "resnet50": "Keras ResNet50 preprocessing: RGB to BGR, subtract ImageNet means [103.939, 116.779, 123.68]"
+    },
+    "transfer_learning": "ImageNet weights, include_top=False, base frozen, batch normalization in inference mode",
+    "split_rule": "stratum_group_quotas",
+    "evaluation_split": "validation",
+    "test_split_used": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "executable": "/home/elzok/.venvs/malaria-prediction-tf/bin/python",
+    "tensorflow": "2.22.0",
+    "keras": "3.16.0",
+    "packages": {
+      "tensorflow": "2.22.0",
+      "keras": "3.16.0",
+      "numpy": "2.5.5",
+      "nvidia-cublas-cu12": "12.9.3.13",
+      "nvidia-cuda-runtime-cu12": "12.9.79",
+      "nvidia-cudnn-cu12": "9.29.0.40",
+      "nvidia-cuda-nvcc-cu12": "12.9.86",
+      "nvidia-cuda-cupti-cu12": "12.9.79"
+    },
+    "tensorflow_built_with_cuda": true
+  },
+  "gpu": {
+    "gpu_devices": [
+      "/physical_device:GPU:0"
+    ],
+    "gpu_name": "NVIDIA GeForce RTX 3060",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "test_operation_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+    "memory_growth": [
+      true
+    ],
+    "memory_info_bytes_at_start": {
+      "current": 17920,
+      "peak": 50688
+    }
+  },
+  "small_training_batch": {
+    "shape": [
+      32,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "min": 0.0,
+    "max": 234.5701904296875,
+    "labels": [
+      0,
+      1
+    ]
+  },
+  "split_file_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "reproducibility_note": "Seeds are fixed for Python, NumPy, and TensorFlow. GPU operations can still differ slightly between runs and environments."
+}

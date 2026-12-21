@@ -1,0 +1,252 @@
+{
+  "phase": 4,
+  "split_rule": "stratum_group_quotas",
+  "seed": 42,
+  "test_split_frozen_before_training": true,
+  "passed": true,
+  "failures": [],
+  "checks": {
+    "disk_png_files": 27558,
+    "manifest_rows": 27558,
+    "assigned_rows": 27558,
+    "assigned_distinct_paths": 27558,
+    "disk_paths_appearing_exactly_once": 27558,
+    "paths_occurring_more_than_once": 0,
+    "disk_paths_absent_from_splits": 0,
+    "split_paths_absent_from_disk": 0,
+    "manifest_paths_absent_from_splits": 0,
+    "split_paths_absent_from_manifest": 0,
+    "split_rows_differing_from_manifest": 0,
+    "split_rows_whose_sha256_differs_from_disk_or_missing_file": 0,
+    "mapping_key_mismatches_against_official_mapping": 0,
+    "canonical_group_mismatches_against_mapping_key": 0,
+    "label_mismatches": 0,
+    "paths_not_project_relative": 0,
+    "canonical_groups": 200,
+    "canonical_groups_in_more_than_one_split": 0,
+    "recorded_patient_groups_in_more_than_one_split": 0,
+    "original_mapping_keys": 201,
+    "original_mapping_keys_in_more_than_one_split": 0,
+    "source_images": 1408,
+    "source_images_in_more_than_one_split": 0,
+    "exact_duplicates": {
+      "sha256": {
+        "duplicate_groups": 0,
+        "duplicate_groups_crossing_splits": 0
+      },
+      "decoded_pixel_sha256": {
+        "duplicate_groups": 0,
+        "duplicate_groups_crossing_splits": 0
+      }
+    },
+    "pairwise_overlap": {
+      "canonical_patient_group": {
+        "train & validation": 0,
+        "train & test": 0,
+        "validation & test": 0
+      },
+      "original_mapping_key": {
+        "train & validation": 0,
+        "train & test": 0,
+        "validation & test": 0
+      },
+      "source_image": {
+        "train & validation": 0,
+        "train & test": 0,
+        "validation & test": 0
+      }
+    },
+    "splits_missing_a_class": []
+  },
+  "existing_leakage_checks": [
+    {
+      "check": "same_image_path_in_multiple_splits",
+      "passed": true
+    },
+    {
+      "check": "same_patient_group_in_multiple_splits",
+      "passed": true
+    },
+    {
+      "check": "same_original_mapping_key_in_multiple_splits",
+      "passed": true
+    },
+    {
+      "check": "same_exact_duplicate_group_in_multiple_splits",
+      "passed": true
+    },
+    {
+      "check": "image_missing_from_assigned_dataset",
+      "passed": true
+    },
+    {
+      "check": "class_label_inconsistent_with_label_mapping",
+      "passed": true
+    },
+    {
+      "check": "class_absent_from_split",
+      "passed": true
+    },
+    {
+      "check": "same_source_image_in_multiple_splits",
+      "passed": true
+    },
+    {
+      "check": "split_paths_exist_and_are_relative",
+      "passed": true
+    }
+  ],
+  "expected_stratum_group_quotas": {
+    "both_classes": {
+      "train": 105,
+      "validation": 23,
+      "test": 22
+    },
+    "uninfected_only": {
+      "train": 35,
+      "validation": 8,
+      "test": 7
+    }
+  },
+  "calculated_quotas": {
+    "both_classes": {
+      "train": 105,
+      "validation": 23,
+      "test": 22
+    },
+    "uninfected_only": {
+      "train": 35,
+      "validation": 8,
+      "test": 7
+    }
+  },
+  "phase3_proposal_quotas": {
+    "both_classes": {
+      "train": 105,
+      "validation": 23,
+      "test": 22
+    },
+    "uninfected_only": {
+      "train": 35,
+      "validation": 8,
+      "test": 7
+    }
+  },
+  "actual_stratum_group_counts": {
+    "both_classes": {
+      "train": 105,
+      "validation": 23,
+      "test": 22
+    },
+    "uninfected_only": {
+      "train": 35,
+      "validation": 8,
+      "test": 7
+    }
+  },
+  "p8_microscope_keys": {
+    "C47P8thinOriginalOlympusCX21": {
+      "images": 67,
+      "canonical_groups": [
+        "P008"
+      ],
+      "splits": [
+        "test"
+      ]
+    },
+    "C47P8thin_Original_Motic": {
+      "images": 77,
+      "canonical_groups": [
+        "P008"
+      ],
+      "splits": [
+        "test"
+      ]
+    }
+  },
+  "composition": {
+    "train": {
+      "images": 19290,
+      "uninfected": 9645,
+      "parasitized": 9645,
+      "canonical_groups": 140,
+      "mapping_keys": 140,
+      "both_class_groups": 105,
+      "uninfected_only_groups": 35,
+      "uninfected_images_from_uninfected_only_groups": 2404,
+      "share_of_uninfected_images_from_uninfected_only_groups": 0.24924831518921722
+    },
+    "validation": {
+      "images": 4134,
+      "uninfected": 2067,
+      "parasitized": 2067,
+      "canonical_groups": 31,
+      "mapping_keys": 31,
+      "both_class_groups": 23,
+      "uninfected_only_groups": 8,
+      "uninfected_images_from_uninfected_only_groups": 535,
+      "share_of_uninfected_images_from_uninfected_only_groups": 0.25882922109337203
+    },
+    "test": {
+      "images": 4134,
+      "uninfected": 2067,
+      "parasitized": 2067,
+      "canonical_groups": 29,
+      "mapping_keys": 30,
+      "both_class_groups": 22,
+      "uninfected_only_groups": 7,
+      "uninfected_images_from_uninfected_only_groups": 476,
+      "share_of_uninfected_images_from_uninfected_only_groups": 0.23028543783260763
+    }
+  },
+  "parasitized_concentration": {
+    "train": {
+      "groups_with_parasitized_images": 105,
+      "largest_parasitized_group": "P029",
+      "largest_group_parasitized_images": 633,
+      "largest_group_share": 0.0656298600311042,
+      "top_3_share": 0.183618455158113
+    },
+    "validation": {
+      "groups_with_parasitized_images": 23,
+      "largest_parasitized_group": "P020",
+      "largest_group_parasitized_images": 507,
+      "largest_group_share": 0.24528301886792453,
+      "top_3_share": 0.5312046444121916
+    },
+    "test": {
+      "groups_with_parasitized_images": 22,
+      "largest_parasitized_group": "P004",
+      "largest_group_parasitized_images": 616,
+      "largest_group_share": 0.2980164489598452,
+      "top_3_share": 0.6178035800677311
+    }
+  },
+  "reproduction": {
+    "train": {
+      "matches_quota_function": true,
+      "matches_phase3_proposal_function": true
+    },
+    "validation": {
+      "matches_quota_function": true,
+      "matches_phase3_proposal_function": true
+    },
+    "test": {
+      "matches_quota_function": true,
+      "matches_phase3_proposal_function": true
+    }
+  },
+  "repeated_generation_identical": true,
+  "groups_assigned_differently_from_archived_phase2_split": 98,
+  "split_file_sha256": {
+    "data/splits/train.csv": "e64f1ae3e92a25a16c34c11bc8c9532874a4a9599568cade99ca87be4d89aae4",
+    "data/splits/validation.csv": "bb01f7f73cd1b6cd9c8a1e22b21e400e41eba7422046f474d80396eec8def8f1",
+    "data/splits/test.csv": "9e307a1ba6837faca5f784cda832e605dd43310ed9009dcc7f3689988cc7a704"
+  },
+  "archived_phase2_split_file_sha256": {
+    "data/splits/archive/phase2_patient_aware_split/train.csv": "f93805f945d248ce3ec396cfd67f3d51adf24b6a5c6db625a08c7ce6c216b443",
+    "data/splits/archive/phase2_patient_aware_split/validation.csv": "20923c68e95eab780ba78dce91f680db50dd01aceb0b2ab1eb188f5c64bcab48",
+    "data/splits/archive/phase2_patient_aware_split/test.csv": "018d8691a627b9bac8e18c3cb0806ea76bb4fdd10cba943d9df3622272eb7f0c"
+  },
+  "remaining_uncertainty": "The 50 uninfected-only mapping keys have no patient token. Each is treated as its own group. The mapping files do not independently establish that these keys represent 50 different people."
+}

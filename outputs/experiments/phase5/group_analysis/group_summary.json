@@ -1,0 +1,475 @@
+{
+  "evaluation_split": "validation",
+  "test_split_used": false,
+  "threshold": 0.5,
+  "models": {
+    "custom_cnn": {
+      "validation_images": 4134,
+      "patient_groups": 31,
+      "pooled_image_level": {
+        "accuracy": 0.9598451862602806,
+        "precision_parasitized": 0.9652471855115027,
+        "recall_parasitized": 0.9540396710208031,
+        "f1_parasitized": 0.9596107055961071,
+        "roc_auc": 0.9907381856337137,
+        "confusion_matrix": [
+          [
+            1996,
+            71
+          ],
+          [
+            95,
+            1972
+          ]
+        ]
+      },
+      "largest_group": {
+        "patient_group_id": "P020",
+        "images": 575,
+        "share_of_validation_images": 0.13909046927914853
+      },
+      "largest_three_groups_share_of_validation_images": 0.31446540880503143,
+      "largest_five_groups_share_of_validation_images": 0.4344460570875665,
+      "groups_with_both_classes": 23,
+      "groups_with_only_uninfected_images": 8,
+      "groups_with_only_parasitized_images": 0,
+      "unweighted_mean_of_group_accuracies": {
+        "groups": 31,
+        "mean": 0.961153065067051,
+        "median": 0.967741935483871,
+        "minimum": 0.8902439024390244,
+        "maximum": 1.0
+      },
+      "image_weighted_mean_of_group_accuracies": 0.9598451862602806,
+      "group_parasitized_recall": {
+        "groups": 23,
+        "mean": 0.9298830453236594,
+        "median": 0.9642857142857143,
+        "minimum": 0.6666666666666666,
+        "maximum": 1.0
+      },
+      "group_uninfected_specificity": {
+        "groups": 31,
+        "mean": 0.9657812885513695,
+        "median": 0.9705882352941176,
+        "minimum": 0.8676470588235294,
+        "maximum": 1.0
+      },
+      "errors": 166,
+      "groups_with_most_errors": [
+        {
+          "patient_group_id": "P009",
+          "images": 391,
+          "errors": 29,
+          "share_of_errors": 0.1746987951807229
+        },
+        {
+          "patient_group_id": "P020",
+          "images": 575,
+          "errors": 28,
+          "share_of_errors": 0.1686746987951807
+        },
+        {
+          "patient_group_id": "P041",
+          "images": 334,
+          "errors": 13,
+          "share_of_errors": 0.0783132530120482
+        }
+      ],
+      "interpretation": "The unweighted mean gives each patient group equal weight. The image-weighted mean equals pooled image-level accuracy. These summaries describe the validation groups in this split. They are not independent clinical estimates.",
+      "model": "custom_cnn",
+      "label": "Custom CNN baseline",
+      "scores_file": "outputs/experiments/custom_cnn/validation_scores.npy"
+    },
+    "mobilenetv2": {
+      "validation_images": 4134,
+      "patient_groups": 31,
+      "pooled_image_level": {
+        "accuracy": 0.9446057087566522,
+        "precision_parasitized": 0.9622736418511066,
+        "recall_parasitized": 0.9254958877600387,
+        "f1_parasitized": 0.9435265104808878,
+        "roc_auc": 0.9839810003021657,
+        "confusion_matrix": [
+          [
+            1992,
+            75
+          ],
+          [
+            154,
+            1913
+          ]
+        ]
+      },
+      "largest_group": {
+        "patient_group_id": "P020",
+        "images": 575,
+        "share_of_validation_images": 0.13909046927914853
+      },
+      "largest_three_groups_share_of_validation_images": 0.31446540880503143,
+      "largest_five_groups_share_of_validation_images": 0.4344460570875665,
+      "groups_with_both_classes": 23,
+      "groups_with_only_uninfected_images": 8,
+      "groups_with_only_parasitized_images": 0,
+      "unweighted_mean_of_group_accuracies": {
+        "groups": 31,
+        "mean": 0.9491220116235555,
+        "median": 0.9580838323353293,
+        "minimum": 0.8205128205128205,
+        "maximum": 1.0
+      },
+      "image_weighted_mean_of_group_accuracies": 0.9446057087566522,
+      "group_parasitized_recall": {
+        "groups": 23,
+        "mean": 0.8550912956333278,
+        "median": 0.9285714285714286,
+        "minimum": 0.3076923076923077,
+        "maximum": 1.0
+      },
+      "group_uninfected_specificity": {
+        "groups": 31,
+        "mean": 0.9639326425243182,
+        "median": 0.971830985915493,
+        "minimum": 0.8382352941176471,
+        "maximum": 1.0
+      },
+      "errors": 229,
+      "groups_with_most_errors": [
+        {
+          "patient_group_id": "P009",
+          "images": 391,
+          "errors": 50,
+          "share_of_errors": 0.2183406113537118
+        },
+        {
+          "patient_group_id": "P041",
+          "images": 334,
+          "errors": 29,
+          "share_of_errors": 0.12663755458515283
+        },
+        {
+          "patient_group_id": "P020",
+          "images": 575,
+          "errors": 27,
+          "share_of_errors": 0.11790393013100436
+        }
+      ],
+      "interpretation": "The unweighted mean gives each patient group equal weight. The image-weighted mean equals pooled image-level accuracy. These summaries describe the validation groups in this split. They are not independent clinical estimates.",
+      "model": "mobilenetv2",
+      "label": "MobileNetV2 frozen baseline",
+      "scores_file": "outputs/experiments/mobilenetv2/validation_scores.npy"
+    },
+    "resnet50": {
+      "validation_images": 4134,
+      "patient_groups": 31,
+      "pooled_image_level": {
+        "accuracy": 0.940251572327044,
+        "precision_parasitized": 0.9647599591419816,
+        "recall_parasitized": 0.9138848572810837,
+        "f1_parasitized": 0.9386335403726709,
+        "roc_auc": 0.9851889612822877,
+        "confusion_matrix": [
+          [
+            1998,
+            69
+          ],
+          [
+            178,
+            1889
+          ]
+        ]
+      },
+      "largest_group": {
+        "patient_group_id": "P020",
+        "images": 575,
+        "share_of_validation_images": 0.13909046927914853
+      },
+      "largest_three_groups_share_of_validation_images": 0.31446540880503143,
+      "largest_five_groups_share_of_validation_images": 0.4344460570875665,
+      "groups_with_both_classes": 23,
+      "groups_with_only_uninfected_images": 8,
+      "groups_with_only_parasitized_images": 0,
+      "unweighted_mean_of_group_accuracies": {
+        "groups": 31,
+        "mean": 0.9493606754081596,
+        "median": 0.9640718562874252,
+        "minimum": 0.8461538461538461,
+        "maximum": 1.0
+      },
+      "image_weighted_mean_of_group_accuracies": 0.940251572327044,
+      "group_parasitized_recall": {
+        "groups": 23,
+        "mean": 0.8812430057449009,
+        "median": 0.9508196721311475,
+        "minimum": 0.3076923076923077,
+        "maximum": 1.0
+      },
+      "group_uninfected_specificity": {
+        "groups": 31,
+        "mean": 0.9667468641321743,
+        "median": 0.9841269841269841,
+        "minimum": 0.8823529411764706,
+        "maximum": 1.0
+      },
+      "errors": 247,
+      "groups_with_most_errors": [
+        {
+          "patient_group_id": "P009",
+          "images": 391,
+          "errors": 51,
+          "share_of_errors": 0.20647773279352227
+        },
+        {
+          "patient_group_id": "P041",
+          "images": 334,
+          "errors": 46,
+          "share_of_errors": 0.1862348178137652
+        },
+        {
+          "patient_group_id": "P020",
+          "images": 575,
+          "errors": 35,
+          "share_of_errors": 0.1417004048582996
+        }
+      ],
+      "interpretation": "The unweighted mean gives each patient group equal weight. The image-weighted mean equals pooled image-level accuracy. These summaries describe the validation groups in this split. They are not independent clinical estimates.",
+      "model": "resnet50",
+      "label": "ResNet50 frozen baseline",
+      "scores_file": "outputs/experiments/resnet50/validation_scores.npy"
+    },
+    "mobilenetv2_finetune": {
+      "validation_images": 4134,
+      "patient_groups": 31,
+      "pooled_image_level": {
+        "accuracy": 0.9586357039187228,
+        "precision_parasitized": 0.9735264735264735,
+        "recall_parasitized": 0.9429124334784712,
+        "f1_parasitized": 0.9579749324158269,
+        "roc_auc": 0.9906659794794088,
+        "confusion_matrix": [
+          [
+            2014,
+            53
+          ],
+          [
+            118,
+            1949
+          ]
+        ]
+      },
+      "largest_group": {
+        "patient_group_id": "P020",
+        "images": 575,
+        "share_of_validation_images": 0.13909046927914853
+      },
+      "largest_three_groups_share_of_validation_images": 0.31446540880503143,
+      "largest_five_groups_share_of_validation_images": 0.4344460570875665,
+      "groups_with_both_classes": 23,
+      "groups_with_only_uninfected_images": 8,
+      "groups_with_only_parasitized_images": 0,
+      "unweighted_mean_of_group_accuracies": {
+        "groups": 31,
+        "mean": 0.9617241554190133,
+        "median": 0.9701492537313433,
+        "minimum": 0.8333333333333334,
+        "maximum": 1.0
+      },
+      "image_weighted_mean_of_group_accuracies": 0.9586357039187228,
+      "group_parasitized_recall": {
+        "groups": 23,
+        "mean": 0.8848162909240587,
+        "median": 0.9440298507462687,
+        "minimum": 0.3333333333333333,
+        "maximum": 1.0
+      },
+      "group_uninfected_specificity": {
+        "groups": 31,
+        "mean": 0.9744089748127913,
+        "median": 0.9850746268656716,
+        "minimum": 0.8823529411764706,
+        "maximum": 1.0
+      },
+      "errors": 171,
+      "groups_with_most_errors": [
+        {
+          "patient_group_id": "P009",
+          "images": 391,
+          "errors": 38,
+          "share_of_errors": 0.2222222222222222
+        },
+        {
+          "patient_group_id": "P020",
+          "images": 575,
+          "errors": 23,
+          "share_of_errors": 0.13450292397660818
+        },
+        {
+          "patient_group_id": "P041",
+          "images": 334,
+          "errors": 16,
+          "share_of_errors": 0.0935672514619883
+        }
+      ],
+      "interpretation": "The unweighted mean gives each patient group equal weight. The image-weighted mean equals pooled image-level accuracy. These summaries describe the validation groups in this split. They are not independent clinical estimates.",
+      "model": "mobilenetv2_finetune",
+      "label": "A: MobileNetV2 fine-tuned",
+      "scores_file": "outputs/experiments/phase5/mobilenetv2_finetune/validation_scores.npy"
+    },
+    "resnet50_finetune": {
+      "validation_images": 4134,
+      "patient_groups": 31,
+      "pooled_image_level": {
+        "accuracy": 0.9639574262215772,
+        "precision_parasitized": 0.9838546922300706,
+        "recall_parasitized": 0.9433962264150944,
+        "f1_parasitized": 0.9632007903185972,
+        "roc_auc": 0.9933222765465283,
+        "confusion_matrix": [
+          [
+            2035,
+            32
+          ],
+          [
+            117,
+            1950
+          ]
+        ]
+      },
+      "largest_group": {
+        "patient_group_id": "P020",
+        "images": 575,
+        "share_of_validation_images": 0.13909046927914853
+      },
+      "largest_three_groups_share_of_validation_images": 0.31446540880503143,
+      "largest_five_groups_share_of_validation_images": 0.4344460570875665,
+      "groups_with_both_classes": 23,
+      "groups_with_only_uninfected_images": 8,
+      "groups_with_only_parasitized_images": 0,
+      "unweighted_mean_of_group_accuracies": {
+        "groups": 31,
+        "mean": 0.9687770392447205,
+        "median": 0.9763779527559056,
+        "minimum": 0.8717948717948718,
+        "maximum": 1.0
+      },
+      "image_weighted_mean_of_group_accuracies": 0.9639574262215772,
+      "group_parasitized_recall": {
+        "groups": 23,
+        "mean": 0.9027352163430705,
+        "median": 0.9550561797752809,
+        "minimum": 0.46153846153846156,
+        "maximum": 1.0
+      },
+      "group_uninfected_specificity": {
+        "groups": 31,
+        "mean": 0.9845422214072873,
+        "median": 0.9850746268656716,
+        "minimum": 0.9411764705882353,
+        "maximum": 1.0
+      },
+      "errors": 149,
+      "groups_with_most_errors": [
+        {
+          "patient_group_id": "P009",
+          "images": 391,
+          "errors": 35,
+          "share_of_errors": 0.2348993288590604
+        },
+        {
+          "patient_group_id": "P041",
+          "images": 334,
+          "errors": 21,
+          "share_of_errors": 0.14093959731543623
+        },
+        {
+          "patient_group_id": "P020",
+          "images": 575,
+          "errors": 16,
+          "share_of_errors": 0.10738255033557047
+        }
+      ],
+      "interpretation": "The unweighted mean gives each patient group equal weight. The image-weighted mean equals pooled image-level accuracy. These summaries describe the validation groups in this split. They are not independent clinical estimates.",
+      "model": "resnet50_finetune",
+      "label": "B: ResNet50 fine-tuned",
+      "scores_file": "outputs/experiments/phase5/resnet50_finetune/validation_scores.npy"
+    },
+    "custom_cnn_no_augmentation": {
+      "validation_images": 4134,
+      "patient_groups": 31,
+      "pooled_image_level": {
+        "accuracy": 0.9591194968553459,
+        "precision_parasitized": 0.9661100196463654,
+        "recall_parasitized": 0.9516207063376875,
+        "f1_parasitized": 0.958810626370948,
+        "roc_auc": 0.9881097411836519,
+        "confusion_matrix": [
+          [
+            1998,
+            69
+          ],
+          [
+            100,
+            1967
+          ]
+        ]
+      },
+      "largest_group": {
+        "patient_group_id": "P020",
+        "images": 575,
+        "share_of_validation_images": 0.13909046927914853
+      },
+      "largest_three_groups_share_of_validation_images": 0.31446540880503143,
+      "largest_five_groups_share_of_validation_images": 0.4344460570875665,
+      "groups_with_both_classes": 23,
+      "groups_with_only_uninfected_images": 8,
+      "groups_with_only_parasitized_images": 0,
+      "unweighted_mean_of_group_accuracies": {
+        "groups": 31,
+        "mean": 0.9611844644484183,
+        "median": 0.968503937007874,
+        "minimum": 0.9024390243902439,
+        "maximum": 1.0
+      },
+      "image_weighted_mean_of_group_accuracies": 0.9591194968553459,
+      "group_parasitized_recall": {
+        "groups": 23,
+        "mean": 0.9275409566997344,
+        "median": 0.9626865671641791,
+        "minimum": 0.6666666666666666,
+        "maximum": 1.0
+      },
+      "group_uninfected_specificity": {
+        "groups": 31,
+        "mean": 0.9667095209126519,
+        "median": 0.9841269841269841,
+        "minimum": 0.8823529411764706,
+        "maximum": 1.0
+      },
+      "errors": 169,
+      "groups_with_most_errors": [
+        {
+          "patient_group_id": "P020",
+          "images": 575,
+          "errors": 31,
+          "share_of_errors": 0.1834319526627219
+        },
+        {
+          "patient_group_id": "P009",
+          "images": 391,
+          "errors": 29,
+          "share_of_errors": 0.17159763313609466
+        },
+        {
+          "patient_group_id": "P041",
+          "images": 334,
+          "errors": 13,
+          "share_of_errors": 0.07692307692307693
+        }
+      ],
+      "interpretation": "The unweighted mean gives each patient group equal weight. The image-weighted mean equals pooled image-level accuracy. These summaries describe the validation groups in this split. They are not independent clinical estimates.",
+      "model": "custom_cnn_no_augmentation",
+      "label": "C: Custom CNN without augmentation",
+      "scores_file": "outputs/experiments/phase5/custom_cnn_no_augmentation/validation_scores.npy"
+    }
+  }
+}

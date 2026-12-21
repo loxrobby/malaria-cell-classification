@@ -1,0 +1,165 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "same_image_path_in_multiple_splits",
+      "passed": true,
+      "basis": "verified from split file contents",
+      "details": {
+        "paths_in_more_than_one_split": 0,
+        "examples": [],
+        "paths_repeated_within_one_split": 0,
+        "repeated_examples": []
+      }
+    },
+    {
+      "check": "same_patient_group_in_multiple_splits",
+      "passed": true,
+      "basis": "verified using canonical patient_group_id",
+      "details": {
+        "patient_groups_per_split": {
+          "train": 140,
+          "validation": 30,
+          "test": 30
+        },
+        "pairwise_overlap": {
+          "train & validation": {
+            "count": 0,
+            "examples": []
+          },
+          "train & test": {
+            "count": 0,
+            "examples": []
+          },
+          "validation & test": {
+            "count": 0,
+            "examples": []
+          }
+        }
+      }
+    },
+    {
+      "check": "same_original_mapping_key_in_multiple_splits",
+      "passed": true,
+      "basis": "verified using original mapping keys",
+      "details": {
+        "pairwise_overlap": {
+          "train & validation": {
+            "count": 0,
+            "examples": []
+          },
+          "train & test": {
+            "count": 0,
+            "examples": []
+          },
+          "validation & test": {
+            "count": 0,
+            "examples": []
+          }
+        }
+      }
+    },
+    {
+      "check": "same_exact_duplicate_group_in_multiple_splits",
+      "passed": true,
+      "basis": "verified from file SHA-256 and decoded-pixel SHA-256 stored for each image",
+      "details": {
+        "byte_identical": {
+          "duplicate_groups_in_assigned_images": 0,
+          "duplicate_groups_in_more_than_one_split": 0,
+          "examples": []
+        },
+        "decoded_pixel_identical": {
+          "duplicate_groups_in_assigned_images": 0,
+          "duplicate_groups_in_more_than_one_split": 0,
+          "examples": []
+        }
+      }
+    },
+    {
+      "check": "image_missing_from_assigned_dataset",
+      "passed": true,
+      "basis": "verified by comparing split files, the manifest, and PNG files on disk",
+      "details": {
+        "manifest_images": 27558,
+        "assigned_images": 27558,
+        "manifest_images_missing_from_splits": 0,
+        "missing_examples": [],
+        "assigned_images_not_in_manifest": 0,
+        "unexpected_examples": [],
+        "disk_png_files_missing_from_manifest": 0,
+        "manifest_images_missing_from_disk": 0
+      }
+    },
+    {
+      "check": "class_label_inconsistent_with_label_mapping",
+      "passed": true,
+      "basis": "verified against 0 = Uninfected, 1 = Parasitized, and the class folder name",
+      "details": {
+        "label_mapping": {
+          "Uninfected": 0,
+          "Parasitized": 1
+        },
+        "inconsistent_rows": 0,
+        "examples": []
+      }
+    },
+    {
+      "check": "class_absent_from_split",
+      "passed": true,
+      "basis": "verified from labels in each split",
+      "details": {
+        "class_counts": {
+          "train": {
+            "Uninfected": 9645,
+            "Parasitized": 9645
+          },
+          "validation": {
+            "Uninfected": 2067,
+            "Parasitized": 2067
+          },
+          "test": {
+            "Uninfected": 2067,
+            "Parasitized": 2067
+          }
+        },
+        "absent": []
+      }
+    },
+    {
+      "check": "same_source_image_in_multiple_splits",
+      "passed": true,
+      "basis": "verified from the filename portion before '_cell_<number>.png'",
+      "details": {
+        "source_images_per_split": {
+          "train": 1005,
+          "validation": 191,
+          "test": 212
+        },
+        "pairwise_overlap": {
+          "train & validation": {
+            "count": 0,
+            "examples": []
+          },
+          "train & test": {
+            "count": 0,
+            "examples": []
+          },
+          "validation & test": {
+            "count": 0,
+            "examples": []
+          }
+        }
+      }
+    },
+    {
+      "check": "split_paths_exist_and_are_relative",
+      "passed": true,
+      "basis": "verified on the local filesystem",
+      "details": {
+        "problems": 0,
+        "examples": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "images_checked": 27558,
+  "byte_identical": {
+    "method": "SHA-256 of the file bytes",
+    "duplicate_groups": 0,
+    "files_in_duplicate_groups": 0,
+    "groups_with_label_conflict": 0,
+    "groups_crossing_patient_groups": 0,
+    "groups": []
+  },
+  "decoded_pixel_identical": {
+    "method": "SHA-256 of color mode, width, height, and decoded pixel bytes",
+    "duplicate_groups": 0,
+    "files_in_duplicate_groups": 0,
+    "groups_with_label_conflict": 0,
+    "groups_crossing_patient_groups": 0,
+    "groups": []
+  },
+  "label_conflicts": 0,
+  "duplicate_groups_crossing_patient_groups": 0,
+  "near_duplicate_detection": "Not performed. Near-duplicate similarity is left as a possible later investigation and is not used to delete or exclude images."
+}
